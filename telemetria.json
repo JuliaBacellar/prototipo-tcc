@@ -1,0 +1,9758 @@
+[
+  {
+    "speed_kmh": 4.780968993145507e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 0.0
+  },
+  {
+    "speed_kmh": 5.8410778365214355e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 0.11
+  },
+  {
+    "speed_kmh": 2.3883224002929637e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 0.22
+  },
+  {
+    "speed_kmh": 4.205285222269595e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 0.33
+  },
+  {
+    "speed_kmh": 2.775737357296748e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 0.44
+  },
+  {
+    "speed_kmh": 3.1170018246484688e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 0.56
+  },
+  {
+    "speed_kmh": 1.141346388067177e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 0.67
+  },
+  {
+    "speed_kmh": 4.596819508151384e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 0.78
+  },
+  {
+    "speed_kmh": 4.7870189519017e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 0.89
+  },
+  {
+    "speed_kmh": 3.613801027313457e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 1.0
+  },
+  {
+    "speed_kmh": 4.60939099866664e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 1.11
+  },
+  {
+    "speed_kmh": 1.7843481145973783e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 1.22
+  },
+  {
+    "speed_kmh": 5.404711373557802e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 1.34
+  },
+  {
+    "speed_kmh": 3.113153979938943e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 1.45
+  },
+  {
+    "speed_kmh": 1.9529131805029465e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 1.56
+  },
+  {
+    "speed_kmh": 3.407775011510239e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 1.67
+  },
+  {
+    "speed_kmh": 4.093106781510869e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 1.78
+  },
+  {
+    "speed_kmh": 3.7890622479608282e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 1.9
+  },
+  {
+    "speed_kmh": 3.158306299155811e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 2.01
+  },
+  {
+    "speed_kmh": 6.252095658965118e-07,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 2.12
+  },
+  {
+    "speed_kmh": 1.6182949593712692e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 2.23
+  },
+  {
+    "speed_kmh": 3.611377223933232e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 2.34
+  },
+  {
+    "speed_kmh": 4.015092599729542e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 2.46
+  },
+  {
+    "speed_kmh": 6.448719432228245e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 2.57
+  },
+  {
+    "speed_kmh": 7.618043127877172e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 2.68
+  },
+  {
+    "speed_kmh": 3.2925670438999077e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 2.79
+  },
+  {
+    "speed_kmh": 6.162057161418488e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 2.9
+  },
+  {
+    "speed_kmh": 1.360964915875229e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 3.02
+  },
+  {
+    "speed_kmh": 5.556209544010926e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 3.13
+  },
+  {
+    "speed_kmh": 2.6738268843473634e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 3.24
+  },
+  {
+    "speed_kmh": 1.1214240203116788e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 3.35
+  },
+  {
+    "speed_kmh": 5.811123742205382e-07,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 3.46
+  },
+  {
+    "speed_kmh": 3.0262276595749427e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 3.57
+  },
+  {
+    "speed_kmh": 7.007630301814061e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 3.68
+  },
+  {
+    "speed_kmh": 9.684629276307533e-07,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 3.8
+  },
+  {
+    "speed_kmh": 2.621321073092986e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 3.91
+  },
+  {
+    "speed_kmh": 1.5964761814757367e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 4.02
+  },
+  {
+    "speed_kmh": 2.9172895210649585e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 4.13
+  },
+  {
+    "speed_kmh": 1.37430959057383e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 4.24
+  },
+  {
+    "speed_kmh": 3.6523776998365065e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 4.35
+  },
+  {
+    "speed_kmh": 3.79615516976628e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 4.47
+  },
+  {
+    "speed_kmh": 4.056523721374106e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 4.58
+  },
+  {
+    "speed_kmh": 4.564896244119154e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 4.69
+  },
+  {
+    "speed_kmh": 2.1545658910326893e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 4.8
+  },
+  {
+    "speed_kmh": 4.273060312698362e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 4.91
+  },
+  {
+    "speed_kmh": 1.707658725536021e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 5.02
+  },
+  {
+    "speed_kmh": 1.5413288565468974e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 5.13
+  },
+  {
+    "speed_kmh": 3.1368783766083652e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 5.24
+  },
+  {
+    "speed_kmh": 4.334933692007326e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 5.36
+  },
+  {
+    "speed_kmh": 5.939298716839403e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 5.47
+  },
+  {
+    "speed_kmh": 5.6187027439591475e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 5.58
+  },
+  {
+    "speed_kmh": 4.905946298094932e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 5.69
+  },
+  {
+    "speed_kmh": 6.254007530515082e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 5.8
+  },
+  {
+    "speed_kmh": 1.3088714467812679e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 5.91
+  },
+  {
+    "speed_kmh": 5.813083134853514e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 6.02
+  },
+  {
+    "speed_kmh": 5.813083134853514e-06,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 6.13
+  },
+  {
+    "speed_kmh": 0.09837161004543304,
+    "rpm": 266,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 6.25
+  },
+  {
+    "speed_kmh": 0.049782779067754745,
+    "rpm": 372,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 6.36
+  },
+  {
+    "speed_kmh": 0.003361891256645322,
+    "rpm": 478,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 6.47
+  },
+  {
+    "speed_kmh": 0.009323431178927422,
+    "rpm": 581,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 6.58
+  },
+  {
+    "speed_kmh": 0.0003400646382942796,
+    "rpm": 687,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 6.69
+  },
+  {
+    "speed_kmh": 0.002678220858797431,
+    "rpm": 793,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 6.8
+  },
+  {
+    "speed_kmh": 0.00038631900679320097,
+    "rpm": 899,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 6.91
+  },
+  {
+    "speed_kmh": 0.000974763766862452,
+    "rpm": 1008,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 7.02
+  },
+  {
+    "speed_kmh": 0.0001621461269678548,
+    "rpm": 1114,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 7.13
+  },
+  {
+    "speed_kmh": 0.0003848969645332545,
+    "rpm": 1220,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 7.24
+  },
+  {
+    "speed_kmh": 8.119502308545634e-05,
+    "rpm": 1326,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 7.35
+  },
+  {
+    "speed_kmh": 0.0001578737865202129,
+    "rpm": 1429,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 7.46
+  },
+  {
+    "speed_kmh": 2.7344840418663807e-05,
+    "rpm": 1535,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 7.58
+  },
+  {
+    "speed_kmh": 5.1557373808464035e-05,
+    "rpm": 1638,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 7.68
+  },
+  {
+    "speed_kmh": 2.0845238395850174e-05,
+    "rpm": 1744,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 7.79
+  },
+  {
+    "speed_kmh": 1.0522635420784354e-05,
+    "rpm": 1847,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 7.9
+  },
+  {
+    "speed_kmh": 4.800935585080879e-06,
+    "rpm": 1950,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 8.01
+  },
+  {
+    "speed_kmh": 5.060875537310494e-06,
+    "rpm": 2056,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 8.12
+  },
+  {
+    "speed_kmh": 3.933179414161714e-06,
+    "rpm": 2102,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 8.23
+  },
+  {
+    "speed_kmh": 8.762930519878864e-06,
+    "rpm": 2102,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 8.34
+  },
+  {
+    "speed_kmh": 1.5078214801178547e-06,
+    "rpm": 2101,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 8.45
+  },
+  {
+    "speed_kmh": 0.02404971420764923,
+    "rpm": 2101,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.5030992031097412,
+    "timestamp": 8.56
+  },
+  {
+    "speed_kmh": 0.13811351358890533,
+    "rpm": 2101,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.15344946086406708,
+    "timestamp": 8.68
+  },
+  {
+    "speed_kmh": 0.04448691010475159,
+    "rpm": 2101,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 8.79
+  },
+  {
+    "speed_kmh": 0.048570215702056885,
+    "rpm": 2101,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 8.9
+  },
+  {
+    "speed_kmh": 0.023332111537456512,
+    "rpm": 2101,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 9.01
+  },
+  {
+    "speed_kmh": 0.004011413548141718,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 9.12
+  },
+  {
+    "speed_kmh": 0.0038151261396706104,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 9.23
+  },
+  {
+    "speed_kmh": 0.0002862040710169822,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 9.34
+  },
+  {
+    "speed_kmh": 0.00044870248530060053,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 9.46
+  },
+  {
+    "speed_kmh": 0.0004630887706298381,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 9.56
+  },
+  {
+    "speed_kmh": 0.0004414955619722605,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 9.67
+  },
+  {
+    "speed_kmh": 0.00041869195410981774,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 9.79
+  },
+  {
+    "speed_kmh": 0.00039698841283097863,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 9.89
+  },
+  {
+    "speed_kmh": 0.00037685365532524884,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 10.01
+  },
+  {
+    "speed_kmh": 0.00035972605110146105,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 10.12
+  },
+  {
+    "speed_kmh": 0.0003430078213568777,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 10.23
+  },
+  {
+    "speed_kmh": 0.00033085199538618326,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 10.34
+  },
+  {
+    "speed_kmh": 0.00031860702438279986,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 10.45
+  },
+  {
+    "speed_kmh": 0.0003107735246885568,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 10.56
+  },
+  {
+    "speed_kmh": 0.00030248239636421204,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 10.67
+  },
+  {
+    "speed_kmh": 0.0002965377934742719,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 10.78
+  },
+  {
+    "speed_kmh": 0.000286363618215546,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 10.89
+  },
+  {
+    "speed_kmh": 0.00028334034141153097,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 11.01
+  },
+  {
+    "speed_kmh": 0.0002770220744423568,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 11.12
+  },
+  {
+    "speed_kmh": 0.00027426911401562393,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 11.23
+  },
+  {
+    "speed_kmh": 0.00026995051302947104,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 11.34
+  },
+  {
+    "speed_kmh": 0.0002657350560184568,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 11.45
+  },
+  {
+    "speed_kmh": 0.00026537972735241055,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 11.56
+  },
+  {
+    "speed_kmh": 0.0002641799219418317,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 11.67
+  },
+  {
+    "speed_kmh": 0.00026487812283448875,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 11.78
+  },
+  {
+    "speed_kmh": 0.000257250911090523,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 11.9
+  },
+  {
+    "speed_kmh": 0.0002583452733233571,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 12.01
+  },
+  {
+    "speed_kmh": 0.0002581537119112909,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 12.12
+  },
+  {
+    "speed_kmh": 0.00025618975632824004,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 12.23
+  },
+  {
+    "speed_kmh": 0.00025533855659887195,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 12.34
+  },
+  {
+    "speed_kmh": 0.0002565766917541623,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 12.45
+  },
+  {
+    "speed_kmh": 0.00025530136190354824,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 12.57
+  },
+  {
+    "speed_kmh": 0.00025556929176673293,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 12.68
+  },
+  {
+    "speed_kmh": 0.0002548817719798535,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 12.79
+  },
+  {
+    "speed_kmh": 0.0002550790086388588,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 12.9
+  },
+  {
+    "speed_kmh": 0.000255001854384318,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 13.01
+  },
+  {
+    "speed_kmh": 0.0002544715243857354,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 13.12
+  },
+  {
+    "speed_kmh": 0.0002525598683860153,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 13.23
+  },
+  {
+    "speed_kmh": 0.00025289534823969007,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 13.34
+  },
+  {
+    "speed_kmh": 0.0002552456862758845,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 13.45
+  },
+  {
+    "speed_kmh": 0.00025181370438076556,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 13.56
+  },
+  {
+    "speed_kmh": 0.0002535576932132244,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 13.67
+  },
+  {
+    "speed_kmh": 0.00025152129819616675,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 13.78
+  },
+  {
+    "speed_kmh": 0.0002515072701498866,
+    "rpm": 2100,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 13.89
+  },
+  {
+    "speed_kmh": 0.00025451063993386924,
+    "rpm": 2756,
+    "gear": 1,
+    "throttle": 0.4079999029636383,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 14.0
+  },
+  {
+    "speed_kmh": 0.00025261350674554706,
+    "rpm": 5290,
+    "gear": 1,
+    "throttle": 0.8640006184577942,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 14.12
+  },
+  {
+    "speed_kmh": 0.0002524676965549588,
+    "rpm": 6441,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 14.23
+  },
+  {
+    "speed_kmh": 0.0002523406583350152,
+    "rpm": 6509,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 14.34
+  },
+  {
+    "speed_kmh": 0.00025117400218732655,
+    "rpm": 6387,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 14.45
+  },
+  {
+    "speed_kmh": 0.0002536860411055386,
+    "rpm": 6456,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 14.56
+  },
+  {
+    "speed_kmh": 0.00025531064602546394,
+    "rpm": 6524,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 14.67
+  },
+  {
+    "speed_kmh": 0.00025363487657159567,
+    "rpm": 6401,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 14.78
+  },
+  {
+    "speed_kmh": 0.0002541970752645284,
+    "rpm": 6485,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 14.89
+  },
+  {
+    "speed_kmh": 0.0002525363233871758,
+    "rpm": 6555,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 15.0
+  },
+  {
+    "speed_kmh": 0.0002547565964050591,
+    "rpm": 6416,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 15.11
+  },
+  {
+    "speed_kmh": 0.0002552008081693202,
+    "rpm": 6500,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 15.22
+  },
+  {
+    "speed_kmh": 0.00025266941520385444,
+    "rpm": 6570,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 15.33
+  },
+  {
+    "speed_kmh": 0.0002530402271077037,
+    "rpm": 6416,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 15.44
+  },
+  {
+    "speed_kmh": 0.0002534036757424474,
+    "rpm": 6485,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 15.55
+  },
+  {
+    "speed_kmh": 0.0002530328347347677,
+    "rpm": 6555,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 15.66
+  },
+  {
+    "speed_kmh": 0.0002537560649216175,
+    "rpm": 6416,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 15.77
+  },
+  {
+    "speed_kmh": 0.00025362675660289824,
+    "rpm": 6485,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 15.88
+  },
+  {
+    "speed_kmh": 0.00025371310766786337,
+    "rpm": 5966,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 15.99
+  },
+  {
+    "speed_kmh": 0.0002539749548304826,
+    "rpm": 5508,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 16.11
+  },
+  {
+    "speed_kmh": 0.00025252034538425505,
+    "rpm": 5581,
+    "gear": 1,
+    "throttle": 0.31199994683265686,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 16.22
+  },
+  {
+    "speed_kmh": 0.00025305102462880313,
+    "rpm": 6499,
+    "gear": 1,
+    "throttle": 0.7560003995895386,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 16.33
+  },
+  {
+    "speed_kmh": 0.00025382349849678576,
+    "rpm": 6538,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 16.44
+  },
+  {
+    "speed_kmh": 0.00025247453595511615,
+    "rpm": 6386,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 16.55
+  },
+  {
+    "speed_kmh": 0.00025208169245161116,
+    "rpm": 6455,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 16.67
+  },
+  {
+    "speed_kmh": 0.00025275113875977695,
+    "rpm": 6524,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 16.78
+  },
+  {
+    "speed_kmh": 0.0002540575515013188,
+    "rpm": 6386,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 16.89
+  },
+  {
+    "speed_kmh": 0.0002529034100007266,
+    "rpm": 6455,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 17.0
+  },
+  {
+    "speed_kmh": 0.0002527862961869687,
+    "rpm": 6539,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 17.11
+  },
+  {
+    "speed_kmh": 0.0002529103949200362,
+    "rpm": 6416,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 17.21
+  },
+  {
+    "speed_kmh": 0.00025269726756960154,
+    "rpm": 6485,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 17.32
+  },
+  {
+    "speed_kmh": 0.0002521502901799977,
+    "rpm": 6554,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 17.44
+  },
+  {
+    "speed_kmh": 0.00025318493135273457,
+    "rpm": 6416,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 17.55
+  },
+  {
+    "speed_kmh": 0.00025266397278755903,
+    "rpm": 6485,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 17.66
+  },
+  {
+    "speed_kmh": 0.0002513161161914468,
+    "rpm": 6539,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 17.77
+  },
+  {
+    "speed_kmh": 0.00025221676332876086,
+    "rpm": 6416,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 17.88
+  },
+  {
+    "speed_kmh": 0.0002527009346522391,
+    "rpm": 6470,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 17.99
+  },
+  {
+    "speed_kmh": 0.00025440461467951536,
+    "rpm": 6539,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 18.1
+  },
+  {
+    "speed_kmh": 0.00025260652182623744,
+    "rpm": 6401,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 18.22
+  },
+  {
+    "speed_kmh": 0.00025368534261360765,
+    "rpm": 6456,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 18.33
+  },
+  {
+    "speed_kmh": 0.000254304613918066,
+    "rpm": 6524,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 18.44
+  },
+  {
+    "speed_kmh": 0.00025332425138913095,
+    "rpm": 6387,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 18.55
+  },
+  {
+    "speed_kmh": 0.7188127636909485,
+    "rpm": 3840,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 18.66
+  },
+  {
+    "speed_kmh": 3.349214553833008,
+    "rpm": 2938,
+    "gear": 1,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 18.77
+  },
+  {
+    "speed_kmh": 2.781076192855835,
+    "rpm": 2045,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 18.88
+  },
+  {
+    "speed_kmh": 3.277458906173706,
+    "rpm": 3298,
+    "gear": 3,
+    "throttle": 0.6740000247955322,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 19.0
+  },
+  {
+    "speed_kmh": 3.5972373485565186,
+    "rpm": 5648,
+    "gear": 3,
+    "throttle": 0.7100000977516174,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 19.11
+  },
+  {
+    "speed_kmh": 4.06846809387207,
+    "rpm": 6304,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 19.22
+  },
+  {
+    "speed_kmh": 4.791889667510986,
+    "rpm": 6169,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 19.33
+  },
+  {
+    "speed_kmh": 5.954065799713135,
+    "rpm": 6097,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 19.44
+  },
+  {
+    "speed_kmh": 7.6120429039001465,
+    "rpm": 6343,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 19.55
+  },
+  {
+    "speed_kmh": 9.815556526184082,
+    "rpm": 5901,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 19.66
+  },
+  {
+    "speed_kmh": 12.453519821166992,
+    "rpm": 5655,
+    "gear": 3,
+    "throttle": 0.9159998297691345,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 19.77
+  },
+  {
+    "speed_kmh": 15.069811820983887,
+    "rpm": 3680,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 19.88
+  },
+  {
+    "speed_kmh": 17.455923080444336,
+    "rpm": 2544,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 19.99
+  },
+  {
+    "speed_kmh": 19.147541046142578,
+    "rpm": 3765,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 20.1
+  },
+  {
+    "speed_kmh": 19.282379150390625,
+    "rpm": 6475,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 20.21
+  },
+  {
+    "speed_kmh": 19.675155639648438,
+    "rpm": 6427,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.08849509060382843,
+    "timestamp": 20.32
+  },
+  {
+    "speed_kmh": 20.46503448486328,
+    "rpm": 6303,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 20.43
+  },
+  {
+    "speed_kmh": 21.669736862182617,
+    "rpm": 6193,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 20.54
+  },
+  {
+    "speed_kmh": 23.407838821411133,
+    "rpm": 6329,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 20.66
+  },
+  {
+    "speed_kmh": 25.657316207885742,
+    "rpm": 6409,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.09064998477697372,
+    "timestamp": 20.77
+  },
+  {
+    "speed_kmh": 28.341672897338867,
+    "rpm": 5788,
+    "gear": 3,
+    "throttle": 0.8919997811317444,
+    "brake": 0.0,
+    "steer_angle": -0.21067294478416443,
+    "timestamp": 20.88
+  },
+  {
+    "speed_kmh": 30.89507484436035,
+    "rpm": 3668,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.3134748637676239,
+    "timestamp": 20.99
+  },
+  {
+    "speed_kmh": 33.33264923095703,
+    "rpm": 2782,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 21.1
+  },
+  {
+    "speed_kmh": 35.20485305786133,
+    "rpm": 3176,
+    "gear": 3,
+    "throttle": 0.7220001220703125,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 21.21
+  },
+  {
+    "speed_kmh": 35.279693603515625,
+    "rpm": 6507,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 21.32
+  },
+  {
+    "speed_kmh": 35.5994873046875,
+    "rpm": 6461,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 21.43
+  },
+  {
+    "speed_kmh": 36.26277542114258,
+    "rpm": 6363,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 21.54
+  },
+  {
+    "speed_kmh": 37.382991790771484,
+    "rpm": 6465,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.025412965565919876,
+    "timestamp": 21.66
+  },
+  {
+    "speed_kmh": 38.895774841308594,
+    "rpm": 5843,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.12662407755851746,
+    "timestamp": 21.77
+  },
+  {
+    "speed_kmh": 40.91363525390625,
+    "rpm": 6286,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.2290012240409851,
+    "timestamp": 21.87
+  },
+  {
+    "speed_kmh": 43.48306655883789,
+    "rpm": 5921,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 21.99
+  },
+  {
+    "speed_kmh": 46.19782257080078,
+    "rpm": 4499,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 22.1
+  },
+  {
+    "speed_kmh": 48.68849182128906,
+    "rpm": 3373,
+    "gear": 1,
+    "throttle": 0.6740000247955322,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 22.21
+  },
+  {
+    "speed_kmh": 48.797340393066406,
+    "rpm": 2847,
+    "gear": 1,
+    "throttle": 0.9980006814002991,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 22.32
+  },
+  {
+    "speed_kmh": 48.70155334472656,
+    "rpm": 6571,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 22.42
+  },
+  {
+    "speed_kmh": 50.219791412353516,
+    "rpm": 5241,
+    "gear": 3,
+    "throttle": 0.831999659538269,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 22.53
+  },
+  {
+    "speed_kmh": 52.75946044921875,
+    "rpm": 2500,
+    "gear": 3,
+    "throttle": 0.7460001707077026,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 22.64
+  },
+  {
+    "speed_kmh": 54.811214447021484,
+    "rpm": 2684,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 22.76
+  },
+  {
+    "speed_kmh": 57.28465270996094,
+    "rpm": 2819,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 22.87
+  },
+  {
+    "speed_kmh": 59.72221374511719,
+    "rpm": 2953,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 22.98
+  },
+  {
+    "speed_kmh": 62.24757385253906,
+    "rpm": 3053,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 23.09
+  },
+  {
+    "speed_kmh": 64.75090789794922,
+    "rpm": 3198,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 23.2
+  },
+  {
+    "speed_kmh": 67.3138656616211,
+    "rpm": 3316,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.04572943225502968,
+    "timestamp": 23.31
+  },
+  {
+    "speed_kmh": 69.84730529785156,
+    "rpm": 3463,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.020600471645593643,
+    "timestamp": 23.42
+  },
+  {
+    "speed_kmh": 72.46388244628906,
+    "rpm": 3570,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 23.53
+  },
+  {
+    "speed_kmh": 75.07595825195312,
+    "rpm": 3690,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 23.64
+  },
+  {
+    "speed_kmh": 77.62757110595703,
+    "rpm": 3846,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 23.76
+  },
+  {
+    "speed_kmh": 80.24807739257812,
+    "rpm": 3946,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 23.87
+  },
+  {
+    "speed_kmh": 82.84284210205078,
+    "rpm": 4075,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 23.98
+  },
+  {
+    "speed_kmh": 85.38397216796875,
+    "rpm": 4226,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 24.09
+  },
+  {
+    "speed_kmh": 87.82418823242188,
+    "rpm": 4341,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 24.2
+  },
+  {
+    "speed_kmh": 90.4923324584961,
+    "rpm": 4455,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 24.31
+  },
+  {
+    "speed_kmh": 93.04541778564453,
+    "rpm": 4588,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 24.42
+  },
+  {
+    "speed_kmh": 95.59005737304688,
+    "rpm": 4720,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 24.53
+  },
+  {
+    "speed_kmh": 98.15362548828125,
+    "rpm": 4824,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 24.64
+  },
+  {
+    "speed_kmh": 100.70188903808594,
+    "rpm": 4953,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 24.75
+  },
+  {
+    "speed_kmh": 103.130859375,
+    "rpm": 5116,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 24.86
+  },
+  {
+    "speed_kmh": 104.19274139404297,
+    "rpm": 4888,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 24.97
+  },
+  {
+    "speed_kmh": 105.0116958618164,
+    "rpm": 3975,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 25.09
+  },
+  {
+    "speed_kmh": 106.92115020751953,
+    "rpm": 4027,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 25.2
+  },
+  {
+    "speed_kmh": 108.78075408935547,
+    "rpm": 4102,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 25.31
+  },
+  {
+    "speed_kmh": 110.6378173828125,
+    "rpm": 4177,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 25.42
+  },
+  {
+    "speed_kmh": 112.5167465209961,
+    "rpm": 4240,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 25.53
+  },
+  {
+    "speed_kmh": 114.30995178222656,
+    "rpm": 4332,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 25.64
+  },
+  {
+    "speed_kmh": 116.22073364257812,
+    "rpm": 4356,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 25.75
+  },
+  {
+    "speed_kmh": 118.00193786621094,
+    "rpm": 4460,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.006835458800196648,
+    "timestamp": 25.86
+  },
+  {
+    "speed_kmh": 119.83485412597656,
+    "rpm": 4513,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.06932436674833298,
+    "timestamp": 25.97
+  },
+  {
+    "speed_kmh": 121.57066345214844,
+    "rpm": 4610,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.13051599264144897,
+    "timestamp": 26.08
+  },
+  {
+    "speed_kmh": 123.25276947021484,
+    "rpm": 4658,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.17544206976890564,
+    "timestamp": 26.2
+  },
+  {
+    "speed_kmh": 124.73321533203125,
+    "rpm": 4776,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.11296188831329346,
+    "timestamp": 26.31
+  },
+  {
+    "speed_kmh": 126.41940307617188,
+    "rpm": 4801,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 26.42
+  },
+  {
+    "speed_kmh": 128.04046630859375,
+    "rpm": 4874,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 26.53
+  },
+  {
+    "speed_kmh": 129.8018798828125,
+    "rpm": 4898,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 26.64
+  },
+  {
+    "speed_kmh": 131.58468627929688,
+    "rpm": 4944,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 26.75
+  },
+  {
+    "speed_kmh": 133.3026580810547,
+    "rpm": 5005,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 26.86
+  },
+  {
+    "speed_kmh": 135.09971618652344,
+    "rpm": 5079,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 26.97
+  },
+  {
+    "speed_kmh": 136.7876434326172,
+    "rpm": 5116,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 27.08
+  },
+  {
+    "speed_kmh": 138.50860595703125,
+    "rpm": 5199,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 27.2
+  },
+  {
+    "speed_kmh": 140.16207885742188,
+    "rpm": 5262,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 27.31
+  },
+  {
+    "speed_kmh": 140.8368682861328,
+    "rpm": 5104,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 27.42
+  },
+  {
+    "speed_kmh": 140.94215393066406,
+    "rpm": 4219,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 27.53
+  },
+  {
+    "speed_kmh": 142.20372009277344,
+    "rpm": 4202,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 27.64
+  },
+  {
+    "speed_kmh": 143.41297912597656,
+    "rpm": 4266,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 27.75
+  },
+  {
+    "speed_kmh": 144.60678100585938,
+    "rpm": 4288,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 27.86
+  },
+  {
+    "speed_kmh": 145.82327270507812,
+    "rpm": 4320,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 27.97
+  },
+  {
+    "speed_kmh": 146.97946166992188,
+    "rpm": 4367,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 28.07
+  },
+  {
+    "speed_kmh": 148.18666076660156,
+    "rpm": 4408,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 28.19
+  },
+  {
+    "speed_kmh": 149.39083862304688,
+    "rpm": 4440,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 28.3
+  },
+  {
+    "speed_kmh": 150.6187286376953,
+    "rpm": 4466,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 28.41
+  },
+  {
+    "speed_kmh": 151.8191680908203,
+    "rpm": 4528,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 28.52
+  },
+  {
+    "speed_kmh": 153.06471252441406,
+    "rpm": 4560,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 28.63
+  },
+  {
+    "speed_kmh": 154.31619262695312,
+    "rpm": 4613,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 28.74
+  },
+  {
+    "speed_kmh": 155.59510803222656,
+    "rpm": 4617,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 28.85
+  },
+  {
+    "speed_kmh": 156.88473510742188,
+    "rpm": 4666,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 28.96
+  },
+  {
+    "speed_kmh": 158.15863037109375,
+    "rpm": 4702,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 29.07
+  },
+  {
+    "speed_kmh": 159.4906005859375,
+    "rpm": 4735,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 29.18
+  },
+  {
+    "speed_kmh": 160.80711364746094,
+    "rpm": 4785,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.00916331447660923,
+    "timestamp": 29.29
+  },
+  {
+    "speed_kmh": 162.16448974609375,
+    "rpm": 4822,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.046435534954071045,
+    "timestamp": 29.4
+  },
+  {
+    "speed_kmh": 163.52804565429688,
+    "rpm": 4856,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 29.51
+  },
+  {
+    "speed_kmh": 164.9014892578125,
+    "rpm": 4903,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 29.62
+  },
+  {
+    "speed_kmh": 166.301513671875,
+    "rpm": 4976,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 29.73
+  },
+  {
+    "speed_kmh": 167.73373413085938,
+    "rpm": 4969,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.012143350206315517,
+    "timestamp": 29.84
+  },
+  {
+    "speed_kmh": 169.12612915039062,
+    "rpm": 5046,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.04628775641322136,
+    "timestamp": 29.95
+  },
+  {
+    "speed_kmh": 168.94960021972656,
+    "rpm": 4885,
+    "gear": 5,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.08011431992053986,
+    "timestamp": 30.06
+  },
+  {
+    "speed_kmh": 168.31141662597656,
+    "rpm": 4864,
+    "gear": 5,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.11418722569942474,
+    "timestamp": 30.18
+  },
+  {
+    "speed_kmh": 167.62771606445312,
+    "rpm": 4840,
+    "gear": 5,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.1476140022277832,
+    "timestamp": 30.29
+  },
+  {
+    "speed_kmh": 166.76187133789062,
+    "rpm": 4812,
+    "gear": 5,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.18231047689914703,
+    "timestamp": 30.4
+  },
+  {
+    "speed_kmh": 165.80638122558594,
+    "rpm": 4777,
+    "gear": 5,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.11337919533252716,
+    "timestamp": 30.51
+  },
+  {
+    "speed_kmh": 164.9612579345703,
+    "rpm": 4750,
+    "gear": 5,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 30.61
+  },
+  {
+    "speed_kmh": 164.2251739501953,
+    "rpm": 5642,
+    "gear": 1,
+    "throttle": 0.38181817531585693,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 30.73
+  },
+  {
+    "speed_kmh": 163.67843627929688,
+    "rpm": 5516,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 30.84
+  },
+  {
+    "speed_kmh": 162.8365020751953,
+    "rpm": 5948,
+    "gear": 4,
+    "throttle": 0.25199997425079346,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 30.95
+  },
+  {
+    "speed_kmh": 163.27767944335938,
+    "rpm": 6026,
+    "gear": 4,
+    "throttle": 0.6960002779960632,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 31.06
+  },
+  {
+    "speed_kmh": 164.7059326171875,
+    "rpm": 6120,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 31.17
+  },
+  {
+    "speed_kmh": 166.26870727539062,
+    "rpm": 6206,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 31.28
+  },
+  {
+    "speed_kmh": 167.95066833496094,
+    "rpm": 6237,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.01773594133555889,
+    "timestamp": 31.39
+  },
+  {
+    "speed_kmh": 168.04812622070312,
+    "rpm": 6102,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.0519728809595108,
+    "timestamp": 31.5
+  },
+  {
+    "speed_kmh": 167.4176483154297,
+    "rpm": 6077,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.08643701672554016,
+    "timestamp": 31.61
+  },
+  {
+    "speed_kmh": 166.68565368652344,
+    "rpm": 6054,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.12025496363639832,
+    "timestamp": 31.72
+  },
+  {
+    "speed_kmh": 165.89230346679688,
+    "rpm": 6010,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.15535391867160797,
+    "timestamp": 31.83
+  },
+  {
+    "speed_kmh": 164.95272827148438,
+    "rpm": 5975,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.18987251818180084,
+    "timestamp": 31.94
+  },
+  {
+    "speed_kmh": 163.79071044921875,
+    "rpm": 5922,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.2258281707763672,
+    "timestamp": 32.05
+  },
+  {
+    "speed_kmh": 162.69862365722656,
+    "rpm": 5870,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 32.16
+  },
+  {
+    "speed_kmh": 161.7681884765625,
+    "rpm": 5863,
+    "gear": 4,
+    "throttle": 0.13200001418590546,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 32.27
+  },
+  {
+    "speed_kmh": 161.00137329101562,
+    "rpm": 5825,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 32.38
+  },
+  {
+    "speed_kmh": 160.19566345214844,
+    "rpm": 5814,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 32.49
+  },
+  {
+    "speed_kmh": 159.58363342285156,
+    "rpm": 5795,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0020637644920498133,
+    "timestamp": 32.6
+  },
+  {
+    "speed_kmh": 159.0688934326172,
+    "rpm": 5775,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.03934311121702194,
+    "timestamp": 32.71
+  },
+  {
+    "speed_kmh": 158.5230712890625,
+    "rpm": 5758,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.07894448935985565,
+    "timestamp": 32.82
+  },
+  {
+    "speed_kmh": 157.97549438476562,
+    "rpm": 5737,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 32.93
+  },
+  {
+    "speed_kmh": 157.44313049316406,
+    "rpm": 5720,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 33.04
+  },
+  {
+    "speed_kmh": 156.94781494140625,
+    "rpm": 5697,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 33.15
+  },
+  {
+    "speed_kmh": 156.43873596191406,
+    "rpm": 5685,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.037456490099430084,
+    "timestamp": 33.26
+  },
+  {
+    "speed_kmh": 155.92417907714844,
+    "rpm": 5664,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0762222558259964,
+    "timestamp": 33.37
+  },
+  {
+    "speed_kmh": 155.34544372558594,
+    "rpm": 5636,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.11633957922458649,
+    "timestamp": 33.48
+  },
+  {
+    "speed_kmh": 154.6620330810547,
+    "rpm": 5608,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.11457996070384979,
+    "timestamp": 33.59
+  },
+  {
+    "speed_kmh": 153.9979248046875,
+    "rpm": 5582,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 33.7
+  },
+  {
+    "speed_kmh": 153.4346466064453,
+    "rpm": 5608,
+    "gear": 4,
+    "throttle": 0.25199997425079346,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 33.81
+  },
+  {
+    "speed_kmh": 153.8749542236328,
+    "rpm": 5698,
+    "gear": 4,
+    "throttle": 0.6960002779960632,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 33.92
+  },
+  {
+    "speed_kmh": 155.38070678710938,
+    "rpm": 5808,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 34.03
+  },
+  {
+    "speed_kmh": 156.47630310058594,
+    "rpm": 5687,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 34.14
+  },
+  {
+    "speed_kmh": 155.96788024902344,
+    "rpm": 5665,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 34.25
+  },
+  {
+    "speed_kmh": 155.45799255371094,
+    "rpm": 5649,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 34.36
+  },
+  {
+    "speed_kmh": 154.95423889160156,
+    "rpm": 5627,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.00983402505517006,
+    "timestamp": 34.47
+  },
+  {
+    "speed_kmh": 154.45440673828125,
+    "rpm": 5611,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.05041581392288208,
+    "timestamp": 34.59
+  },
+  {
+    "speed_kmh": 153.94322204589844,
+    "rpm": 5593,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.0901523232460022,
+    "timestamp": 34.7
+  },
+  {
+    "speed_kmh": 152.40017700195312,
+    "rpm": 5398,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.7482543587684631,
+    "steer_angle": -0.13133855164051056,
+    "timestamp": 34.81
+  },
+  {
+    "speed_kmh": 146.95310974121094,
+    "rpm": 5138,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.8302785158157349,
+    "steer_angle": -0.1745518445968628,
+    "timestamp": 34.91
+  },
+  {
+    "speed_kmh": 142.3225555419922,
+    "rpm": 4979,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.6879199147224426,
+    "steer_angle": -0.22059422731399536,
+    "timestamp": 35.03
+  },
+  {
+    "speed_kmh": 137.677490234375,
+    "rpm": 4827,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.7132044434547424,
+    "steer_angle": -0.269254207611084,
+    "timestamp": 35.14
+  },
+  {
+    "speed_kmh": 133.43609619140625,
+    "rpm": 4635,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.7662762999534607,
+    "steer_angle": -0.3206039071083069,
+    "timestamp": 35.25
+  },
+  {
+    "speed_kmh": 128.944580078125,
+    "rpm": 4482,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.6853197813034058,
+    "steer_angle": -0.37473031878471375,
+    "timestamp": 35.36
+  },
+  {
+    "speed_kmh": 125.00505065917969,
+    "rpm": 4318,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.7310147881507874,
+    "steer_angle": -0.4316399395465851,
+    "timestamp": 35.47
+  },
+  {
+    "speed_kmh": 121.06697082519531,
+    "rpm": 4157,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.8044191598892212,
+    "steer_angle": -0.49123743176460266,
+    "timestamp": 35.58
+  },
+  {
+    "speed_kmh": 117.0074234008789,
+    "rpm": 4078,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.5862880349159241,
+    "steer_angle": -0.5537335276603699,
+    "timestamp": 35.69
+  },
+  {
+    "speed_kmh": 113.41776275634766,
+    "rpm": 3800,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.7647435069084167,
+    "steer_angle": -0.620754599571228,
+    "timestamp": 35.81
+  },
+  {
+    "speed_kmh": 109.63414001464844,
+    "rpm": 3754,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.7116482853889465,
+    "steer_angle": -0.6889095902442932,
+    "timestamp": 35.92
+  },
+  {
+    "speed_kmh": 105.75580596923828,
+    "rpm": 3530,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.7623395919799805,
+    "steer_angle": -0.7600454688072205,
+    "timestamp": 36.03
+  },
+  {
+    "speed_kmh": 102.15328979492188,
+    "rpm": 3469,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.7025730609893799,
+    "steer_angle": -0.8343198299407959,
+    "timestamp": 36.14
+  },
+  {
+    "speed_kmh": 98.36093139648438,
+    "rpm": 3283,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.8544650673866272,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 36.25
+  },
+  {
+    "speed_kmh": 94.52454376220703,
+    "rpm": 3240,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.6767435669898987,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 36.36
+  },
+  {
+    "speed_kmh": 90.95228576660156,
+    "rpm": 3041,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.7225175499916077,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 36.47
+  },
+  {
+    "speed_kmh": 87.47721099853516,
+    "rpm": 2946,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.7403459548950195,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 36.58
+  },
+  {
+    "speed_kmh": 83.74095916748047,
+    "rpm": 2830,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.7427597045898438,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 36.69
+  },
+  {
+    "speed_kmh": 80.24979400634766,
+    "rpm": 2743,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.6937889456748962,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 36.8
+  },
+  {
+    "speed_kmh": 76.6336898803711,
+    "rpm": 2606,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.7349092960357666,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 36.91
+  },
+  {
+    "speed_kmh": 73.30855560302734,
+    "rpm": 3525,
+    "gear": 1,
+    "throttle": 0.38181817531585693,
+    "brake": 0.6333723664283752,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 37.02
+  },
+  {
+    "speed_kmh": 69.80583953857422,
+    "rpm": 3564,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.7843762040138245,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 37.13
+  },
+  {
+    "speed_kmh": 66.53981018066406,
+    "rpm": 3012,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.6702736616134644,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 37.24
+  },
+  {
+    "speed_kmh": 63.0726318359375,
+    "rpm": 2828,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.7487753033638,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 37.36
+  },
+  {
+    "speed_kmh": 59.67256164550781,
+    "rpm": 2709,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.6560797095298767,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 37.47
+  },
+  {
+    "speed_kmh": 56.28485107421875,
+    "rpm": 2522,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.7472715973854065,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 37.58
+  },
+  {
+    "speed_kmh": 52.7718391418457,
+    "rpm": 2388,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.656926691532135,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 37.69
+  },
+  {
+    "speed_kmh": 49.50440979003906,
+    "rpm": 2289,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.7155900001525879,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 37.8
+  },
+  {
+    "speed_kmh": 48.267269134521484,
+    "rpm": 2267,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 37.91
+  },
+  {
+    "speed_kmh": 47.73952102661133,
+    "rpm": 2247,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 38.02
+  },
+  {
+    "speed_kmh": 47.14011001586914,
+    "rpm": 2230,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 38.13
+  },
+  {
+    "speed_kmh": 46.58454132080078,
+    "rpm": 2218,
+    "gear": 3,
+    "throttle": 0.024000000208616257,
+    "brake": 0.0,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 38.24
+  },
+  {
+    "speed_kmh": 46.04490280151367,
+    "rpm": 3006,
+    "gear": 3,
+    "throttle": 0.45599988102912903,
+    "brake": 0.0,
+    "steer_angle": -0.7676997184753418,
+    "timestamp": 38.35
+  },
+  {
+    "speed_kmh": 46.01247024536133,
+    "rpm": 5382,
+    "gear": 3,
+    "throttle": 0.9000006914138794,
+    "brake": 0.0,
+    "steer_angle": -0.41804930567741394,
+    "timestamp": 38.46
+  },
+  {
+    "speed_kmh": 46.56321716308594,
+    "rpm": 6197,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.06839942932128906,
+    "timestamp": 38.57
+  },
+  {
+    "speed_kmh": 47.45756530761719,
+    "rpm": 6394,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 38.68
+  },
+  {
+    "speed_kmh": 48.815956115722656,
+    "rpm": 6495,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.06555972248315811,
+    "timestamp": 38.79
+  },
+  {
+    "speed_kmh": 50.684627532958984,
+    "rpm": 6135,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 38.9
+  },
+  {
+    "speed_kmh": 53.080543518066406,
+    "rpm": 6016,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 39.01
+  },
+  {
+    "speed_kmh": 55.98646545410156,
+    "rpm": 5582,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.10485109686851501,
+    "timestamp": 39.13
+  },
+  {
+    "speed_kmh": 58.734893798828125,
+    "rpm": 2832,
+    "gear": 3,
+    "throttle": 0.8559997081756592,
+    "brake": 0.0,
+    "steer_angle": -0.21765415370464325,
+    "timestamp": 39.23
+  },
+  {
+    "speed_kmh": 60.98704147338867,
+    "rpm": 3045,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.332258403301239,
+    "timestamp": 39.34
+  },
+  {
+    "speed_kmh": 63.40213394165039,
+    "rpm": 3069,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.44548478722572327,
+    "timestamp": 39.45
+  },
+  {
+    "speed_kmh": 64.6251449584961,
+    "rpm": 3142,
+    "gear": 3,
+    "throttle": 0.9639999270439148,
+    "brake": 0.0,
+    "steer_angle": -0.5546365976333618,
+    "timestamp": 39.56
+  },
+  {
+    "speed_kmh": 65.56786346435547,
+    "rpm": 3207,
+    "gear": 3,
+    "throttle": 0.9399998784065247,
+    "brake": 0.0,
+    "steer_angle": -0.6662819981575012,
+    "timestamp": 39.67
+  },
+  {
+    "speed_kmh": 66.70938110351562,
+    "rpm": 3414,
+    "gear": 3,
+    "throttle": 0.9759999513626099,
+    "brake": 0.0,
+    "steer_angle": -0.7743390202522278,
+    "timestamp": 39.78
+  },
+  {
+    "speed_kmh": 67.52599334716797,
+    "rpm": 3216,
+    "gear": 3,
+    "throttle": 0.9279998540878296,
+    "brake": 0.0,
+    "steer_angle": -0.881870687007904,
+    "timestamp": 39.89
+  },
+  {
+    "speed_kmh": 68.25897216796875,
+    "rpm": 3208,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.5789623856544495,
+    "timestamp": 40.0
+  },
+  {
+    "speed_kmh": 67.6544418334961,
+    "rpm": 3154,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.3660210371017456,
+    "timestamp": 40.11
+  },
+  {
+    "speed_kmh": 67.05690002441406,
+    "rpm": 3131,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.4764103889465332,
+    "timestamp": 40.22
+  },
+  {
+    "speed_kmh": 66.42973327636719,
+    "rpm": 3098,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.5871402025222778,
+    "timestamp": 40.33
+  },
+  {
+    "speed_kmh": 65.78541564941406,
+    "rpm": 3130,
+    "gear": 3,
+    "throttle": 0.2279999703168869,
+    "brake": 0.0,
+    "steer_angle": -0.6733218431472778,
+    "timestamp": 40.44
+  },
+  {
+    "speed_kmh": 66.20465850830078,
+    "rpm": 3292,
+    "gear": 3,
+    "throttle": 0.6720002293586731,
+    "brake": 0.0,
+    "steer_angle": -0.32367172837257385,
+    "timestamp": 40.55
+  },
+  {
+    "speed_kmh": 67.68567657470703,
+    "rpm": 3424,
+    "gear": 3,
+    "throttle": 0.9600008130073547,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 40.66
+  },
+  {
+    "speed_kmh": 70.18404388427734,
+    "rpm": 3457,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 40.77
+  },
+  {
+    "speed_kmh": 72.85042572021484,
+    "rpm": 3580,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.014529306441545486,
+    "timestamp": 40.88
+  },
+  {
+    "speed_kmh": 75.55946350097656,
+    "rpm": 3717,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.07197973132133484,
+    "timestamp": 40.99
+  },
+  {
+    "speed_kmh": 78.25861358642578,
+    "rpm": 3822,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 41.1
+  },
+  {
+    "speed_kmh": 80.8994140625,
+    "rpm": 3954,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 41.21
+  },
+  {
+    "speed_kmh": 83.58246612548828,
+    "rpm": 4107,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.0331348218023777,
+    "timestamp": 41.32
+  },
+  {
+    "speed_kmh": 86.22640991210938,
+    "rpm": 4195,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.13171784579753876,
+    "timestamp": 41.43
+  },
+  {
+    "speed_kmh": 88.8846435546875,
+    "rpm": 4356,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.2344529926776886,
+    "timestamp": 41.54
+  },
+  {
+    "speed_kmh": 91.167236328125,
+    "rpm": 4588,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.3333345055580139,
+    "timestamp": 41.65
+  },
+  {
+    "speed_kmh": 92.69718170166016,
+    "rpm": 4422,
+    "gear": 3,
+    "throttle": 0.9519999027252197,
+    "brake": 0.0,
+    "steer_angle": -0.4170960783958435,
+    "timestamp": 41.76
+  },
+  {
+    "speed_kmh": 93.55584716796875,
+    "rpm": 4730,
+    "gear": 3,
+    "throttle": 0.9639999270439148,
+    "brake": 0.0,
+    "steer_angle": -0.5145259499549866,
+    "timestamp": 41.87
+  },
+  {
+    "speed_kmh": 93.93831634521484,
+    "rpm": 4665,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.6117092967033386,
+    "timestamp": 41.99
+  },
+  {
+    "speed_kmh": 94.45892333984375,
+    "rpm": 4760,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.6241906881332397,
+    "timestamp": 42.1
+  },
+  {
+    "speed_kmh": 94.70030212402344,
+    "rpm": 4658,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.2745407223701477,
+    "timestamp": 42.21
+  },
+  {
+    "speed_kmh": 95.0593490600586,
+    "rpm": 4750,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 42.32
+  },
+  {
+    "speed_kmh": 95.58949279785156,
+    "rpm": 4815,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.04168549180030823,
+    "timestamp": 42.43
+  },
+  {
+    "speed_kmh": 95.87667846679688,
+    "rpm": 4765,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.1379588097333908,
+    "timestamp": 42.54
+  },
+  {
+    "speed_kmh": 96.01314544677734,
+    "rpm": 4812,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 42.65
+  },
+  {
+    "speed_kmh": 96.37239074707031,
+    "rpm": 4784,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 42.76
+  },
+  {
+    "speed_kmh": 96.24844360351562,
+    "rpm": 4693,
+    "gear": 1,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 42.87
+  },
+  {
+    "speed_kmh": 95.65359497070312,
+    "rpm": 3657,
+    "gear": 4,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 42.98
+  },
+  {
+    "speed_kmh": 95.59951782226562,
+    "rpm": 3673,
+    "gear": 4,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.07552335411310196,
+    "timestamp": 43.09
+  },
+  {
+    "speed_kmh": 95.64407348632812,
+    "rpm": 3702,
+    "gear": 4,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.16925424337387085,
+    "timestamp": 43.2
+  },
+  {
+    "speed_kmh": 95.81596374511719,
+    "rpm": 3720,
+    "gear": 4,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.26554617285728455,
+    "timestamp": 43.31
+  },
+  {
+    "speed_kmh": 96.13031768798828,
+    "rpm": 3705,
+    "gear": 4,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.3591333031654358,
+    "timestamp": 43.42
+  },
+  {
+    "speed_kmh": 96.7535400390625,
+    "rpm": 3782,
+    "gear": 4,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.455118328332901,
+    "timestamp": 43.53
+  },
+  {
+    "speed_kmh": 96.64678955078125,
+    "rpm": 4025,
+    "gear": 1,
+    "throttle": 0.5,
+    "brake": 0.0,
+    "steer_angle": 0.5509055852890015,
+    "timestamp": 43.64
+  },
+  {
+    "speed_kmh": 96.035888671875,
+    "rpm": 4502,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.6469295620918274,
+    "timestamp": 43.75
+  },
+  {
+    "speed_kmh": 94.89441680908203,
+    "rpm": 4354,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.7407048940658569,
+    "timestamp": 43.86
+  },
+  {
+    "speed_kmh": 93.4765853881836,
+    "rpm": 4647,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.726399302482605,
+    "timestamp": 43.97
+  },
+  {
+    "speed_kmh": 92.73712921142578,
+    "rpm": 4636,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.37674903869628906,
+    "timestamp": 44.08
+  },
+  {
+    "speed_kmh": 91.89717864990234,
+    "rpm": 4549,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.027099117636680603,
+    "timestamp": 44.19
+  },
+  {
+    "speed_kmh": 90.96454620361328,
+    "rpm": 4382,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 44.3
+  },
+  {
+    "speed_kmh": 89.81188201904297,
+    "rpm": 4400,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 44.41
+  },
+  {
+    "speed_kmh": 88.55740356445312,
+    "rpm": 4221,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 44.52
+  },
+  {
+    "speed_kmh": 86.84666442871094,
+    "rpm": 3827,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.05144132301211357,
+    "timestamp": 44.63
+  },
+  {
+    "speed_kmh": 84.83473205566406,
+    "rpm": 3626,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.1523323357105255,
+    "timestamp": 44.74
+  },
+  {
+    "speed_kmh": 82.90814971923828,
+    "rpm": 3798,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.2483837902545929,
+    "timestamp": 44.85
+  },
+  {
+    "speed_kmh": 81.16427612304688,
+    "rpm": 3698,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.13094402849674225,
+    "timestamp": 44.96
+  },
+  {
+    "speed_kmh": 79.27176666259766,
+    "rpm": 3568,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.02530192770063877,
+    "timestamp": 45.07
+  },
+  {
+    "speed_kmh": 77.3681411743164,
+    "rpm": 3485,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.12993116676807404,
+    "timestamp": 45.18
+  },
+  {
+    "speed_kmh": 75.50469207763672,
+    "rpm": 3386,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.23551584780216217,
+    "timestamp": 45.29
+  },
+  {
+    "speed_kmh": 73.76482391357422,
+    "rpm": 3328,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.339156836271286,
+    "timestamp": 45.4
+  },
+  {
+    "speed_kmh": 72.01245880126953,
+    "rpm": 3257,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.44659531116485596,
+    "timestamp": 45.51
+  },
+  {
+    "speed_kmh": 70.43995666503906,
+    "rpm": 3284,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.5519893169403076,
+    "timestamp": 45.62
+  },
+  {
+    "speed_kmh": 68.84584045410156,
+    "rpm": 2950,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.6611294746398926,
+    "timestamp": 45.73
+  },
+  {
+    "speed_kmh": 67.16136169433594,
+    "rpm": 2836,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.7711859941482544,
+    "timestamp": 45.84
+  },
+  {
+    "speed_kmh": 65.58511352539062,
+    "rpm": 2784,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.8821366429328918,
+    "timestamp": 45.95
+  },
+  {
+    "speed_kmh": 62.67913055419922,
+    "rpm": 2391,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.684465765953064,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 46.06
+  },
+  {
+    "speed_kmh": 59.374351501464844,
+    "rpm": 2289,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 46.18
+  },
+  {
+    "speed_kmh": 55.35814666748047,
+    "rpm": 2267,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.8545351624488831,
+    "steer_angle": -0.6070494055747986,
+    "timestamp": 46.29
+  },
+  {
+    "speed_kmh": 52.24940872192383,
+    "rpm": 2247,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.5045189261436462,
+    "steer_angle": -0.2573994994163513,
+    "timestamp": 46.4
+  },
+  {
+    "speed_kmh": 48.74522018432617,
+    "rpm": 2229,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.6849005818367004,
+    "steer_angle": 0.0,
+    "timestamp": 46.51
+  },
+  {
+    "speed_kmh": 45.06599426269531,
+    "rpm": 2214,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.6477788686752319,
+    "steer_angle": 0.0,
+    "timestamp": 46.62
+  },
+  {
+    "speed_kmh": 41.11448287963867,
+    "rpm": 2200,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.7594287991523743,
+    "steer_angle": 0.0,
+    "timestamp": 46.73
+  },
+  {
+    "speed_kmh": 37.34342956542969,
+    "rpm": 2189,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.4735209047794342,
+    "steer_angle": 0.0,
+    "timestamp": 46.84
+  },
+  {
+    "speed_kmh": 34.61301803588867,
+    "rpm": 2178,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.6838485598564148,
+    "steer_angle": 0.0,
+    "timestamp": 46.95
+  },
+  {
+    "speed_kmh": 29.81441879272461,
+    "rpm": 2169,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.735765278339386,
+    "steer_angle": 0.0,
+    "timestamp": 47.06
+  },
+  {
+    "speed_kmh": 27.267574310302734,
+    "rpm": 2161,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.4906771183013916,
+    "steer_angle": 0.0,
+    "timestamp": 47.17
+  },
+  {
+    "speed_kmh": 23.574405670166016,
+    "rpm": 2154,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.7779217958450317,
+    "steer_angle": 0.0,
+    "timestamp": 47.28
+  },
+  {
+    "speed_kmh": 19.802104949951172,
+    "rpm": 2147,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.7234640717506409,
+    "steer_angle": 0.0,
+    "timestamp": 47.39
+  },
+  {
+    "speed_kmh": 15.877716064453125,
+    "rpm": 2141,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.6420214176177979,
+    "steer_angle": 0.0,
+    "timestamp": 47.5
+  },
+  {
+    "speed_kmh": 12.578377723693848,
+    "rpm": 2137,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.6620246171951294,
+    "steer_angle": 0.0,
+    "timestamp": 47.61
+  },
+  {
+    "speed_kmh": 9.175212860107422,
+    "rpm": 2132,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.6395284533500671,
+    "steer_angle": 0.0,
+    "timestamp": 47.72
+  },
+  {
+    "speed_kmh": 5.786860466003418,
+    "rpm": 2128,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.6733297109603882,
+    "steer_angle": 0.0,
+    "timestamp": 47.83
+  },
+  {
+    "speed_kmh": 2.2882819175720215,
+    "rpm": 2125,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.6669629812240601,
+    "steer_angle": 0.0,
+    "timestamp": 47.95
+  },
+  {
+    "speed_kmh": 0.801346480846405,
+    "rpm": 2122,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.6529826521873474,
+    "steer_angle": 0.0,
+    "timestamp": 48.06
+  },
+  {
+    "speed_kmh": 0.08523748070001602,
+    "rpm": 2119,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.4768436849117279,
+    "steer_angle": 0.0,
+    "timestamp": 48.17
+  },
+  {
+    "speed_kmh": 0.09914001822471619,
+    "rpm": 2117,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.6641875505447388,
+    "steer_angle": 0.0,
+    "timestamp": 48.28
+  },
+  {
+    "speed_kmh": 0.07238733023405075,
+    "rpm": 2115,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.5722320675849915,
+    "steer_angle": 0.0,
+    "timestamp": 48.39
+  },
+  {
+    "speed_kmh": 0.03189012408256531,
+    "rpm": 2113,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.614928126335144,
+    "steer_angle": 0.0,
+    "timestamp": 48.5
+  },
+  {
+    "speed_kmh": 0.015529587864875793,
+    "rpm": 2111,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.592881977558136,
+    "steer_angle": 0.0,
+    "timestamp": 48.61
+  },
+  {
+    "speed_kmh": 0.00919207464903593,
+    "rpm": 2110,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.604576587677002,
+    "steer_angle": 0.0,
+    "timestamp": 48.72
+  },
+  {
+    "speed_kmh": 0.0026934565976262093,
+    "rpm": 2109,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.5993510484695435,
+    "steer_angle": 0.0,
+    "timestamp": 48.83
+  },
+  {
+    "speed_kmh": 0.0034148094709962606,
+    "rpm": 2108,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.6026096343994141,
+    "steer_angle": 0.0,
+    "timestamp": 48.94
+  },
+  {
+    "speed_kmh": 0.0006058215512894094,
+    "rpm": 2107,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.6011964678764343,
+    "steer_angle": 0.0,
+    "timestamp": 49.05
+  },
+  {
+    "speed_kmh": 0.0012946410570293665,
+    "rpm": 2106,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.602368950843811,
+    "steer_angle": 0.0,
+    "timestamp": 49.16
+  },
+  {
+    "speed_kmh": 0.00038552371552214026,
+    "rpm": 2105,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.6020719408988953,
+    "steer_angle": 0.0,
+    "timestamp": 49.27
+  },
+  {
+    "speed_kmh": 0.0005382091039791703,
+    "rpm": 2104,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.6025137901306152,
+    "steer_angle": 0.0,
+    "timestamp": 49.38
+  },
+  {
+    "speed_kmh": 0.0008540841517969966,
+    "rpm": 2104,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 49.49
+  },
+  {
+    "speed_kmh": 0.0019282065331935883,
+    "rpm": 2103,
+    "gear": 0,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 49.61
+  },
+  {
+    "speed_kmh": 0.0053924014791846275,
+    "rpm": 2103,
+    "gear": 0,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 49.72
+  },
+  {
+    "speed_kmh": 0.00839768722653389,
+    "rpm": 2102,
+    "gear": 0,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 49.83
+  },
+  {
+    "speed_kmh": 0.032817792147397995,
+    "rpm": 2102,
+    "gear": 0,
+    "throttle": 0.0,
+    "brake": 0.6016402244567871,
+    "steer_angle": 0.0,
+    "timestamp": 49.94
+  },
+  {
+    "speed_kmh": 0.002833898412063718,
+    "rpm": 2102,
+    "gear": 0,
+    "throttle": 0.0,
+    "brake": 0.6029556393623352,
+    "steer_angle": 0.0,
+    "timestamp": 50.05
+  },
+  {
+    "speed_kmh": 0.001762529369443655,
+    "rpm": 2102,
+    "gear": 0,
+    "throttle": 0.0,
+    "brake": 0.6041665077209473,
+    "steer_angle": 0.0,
+    "timestamp": 50.16
+  },
+  {
+    "speed_kmh": 0.00090788520174101,
+    "rpm": 2101,
+    "gear": 0,
+    "throttle": 0.0,
+    "brake": 0.6037072539329529,
+    "steer_angle": 0.0,
+    "timestamp": 50.27
+  },
+  {
+    "speed_kmh": 0.003081993665546179,
+    "rpm": 2101,
+    "gear": 0,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 50.38
+  },
+  {
+    "speed_kmh": 0.16852815449237823,
+    "rpm": 2490,
+    "gear": 0,
+    "throttle": 0.37199991941452026,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 50.49
+  },
+  {
+    "speed_kmh": 1.8840839862823486,
+    "rpm": 2630,
+    "gear": 0,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 50.6
+  },
+  {
+    "speed_kmh": 3.6452982425689697,
+    "rpm": 3248,
+    "gear": 0,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 50.71
+  },
+  {
+    "speed_kmh": 5.244213581085205,
+    "rpm": 4375,
+    "gear": 0,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 50.82
+  },
+  {
+    "speed_kmh": 6.872735500335693,
+    "rpm": 5345,
+    "gear": 0,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 50.93
+  },
+  {
+    "speed_kmh": 8.417180061340332,
+    "rpm": 6112,
+    "gear": 0,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.11439716070890427,
+    "timestamp": 51.05
+  },
+  {
+    "speed_kmh": 9.915648460388184,
+    "rpm": 6268,
+    "gear": 0,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.2907257676124573,
+    "timestamp": 51.16
+  },
+  {
+    "speed_kmh": 11.34029483795166,
+    "rpm": 6403,
+    "gear": 0,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.4545266628265381,
+    "timestamp": 51.27
+  },
+  {
+    "speed_kmh": 12.771135330200195,
+    "rpm": 6388,
+    "gear": 0,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.6161012053489685,
+    "timestamp": 51.38
+  },
+  {
+    "speed_kmh": 14.167814254760742,
+    "rpm": 6272,
+    "gear": 0,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.7717845439910889,
+    "timestamp": 51.49
+  },
+  {
+    "speed_kmh": 15.664977073669434,
+    "rpm": 6347,
+    "gear": 0,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.9260734915733337,
+    "timestamp": 51.6
+  },
+  {
+    "speed_kmh": 16.9194393157959,
+    "rpm": 6477,
+    "gear": 0,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.9378106594085693,
+    "timestamp": 51.71
+  },
+  {
+    "speed_kmh": 17.977048873901367,
+    "rpm": 6354,
+    "gear": 0,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 51.82
+  },
+  {
+    "speed_kmh": 19.230958938598633,
+    "rpm": 6499,
+    "gear": 0,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 51.93
+  },
+  {
+    "speed_kmh": 20.29144287109375,
+    "rpm": 6293,
+    "gear": 0,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 52.04
+  },
+  {
+    "speed_kmh": 21.491302490234375,
+    "rpm": 6412,
+    "gear": 0,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 52.15
+  },
+  {
+    "speed_kmh": 22.637035369873047,
+    "rpm": 6432,
+    "gear": 0,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 52.27
+  },
+  {
+    "speed_kmh": 23.73125457763672,
+    "rpm": 6293,
+    "gear": 0,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 52.38
+  },
+  {
+    "speed_kmh": 24.576295852661133,
+    "rpm": 6409,
+    "gear": 0,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.559799313545227,
+    "timestamp": 52.49
+  },
+  {
+    "speed_kmh": 25.648921966552734,
+    "rpm": 6221,
+    "gear": 0,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.47257936000823975,
+    "timestamp": 52.6
+  },
+  {
+    "speed_kmh": 26.536022186279297,
+    "rpm": 6293,
+    "gear": 0,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.6079215407371521,
+    "timestamp": 52.71
+  },
+  {
+    "speed_kmh": 27.296138763427734,
+    "rpm": 6469,
+    "gear": 0,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.7427399754524231,
+    "timestamp": 52.82
+  },
+  {
+    "speed_kmh": 28.220806121826172,
+    "rpm": 6261,
+    "gear": 0,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.8770490884780884,
+    "timestamp": 52.93
+  },
+  {
+    "speed_kmh": 29.128549575805664,
+    "rpm": 6359,
+    "gear": 0,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.5760585069656372,
+    "timestamp": 53.04
+  },
+  {
+    "speed_kmh": 29.831464767456055,
+    "rpm": 6322,
+    "gear": 0,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.22640864551067352,
+    "timestamp": 53.15
+  },
+  {
+    "speed_kmh": 31.35723876953125,
+    "rpm": 6351,
+    "gear": 0,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 53.26
+  },
+  {
+    "speed_kmh": 32.04368591308594,
+    "rpm": 5436,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 53.37
+  },
+  {
+    "speed_kmh": 32.005889892578125,
+    "rpm": 5041,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 53.48
+  },
+  {
+    "speed_kmh": 31.732309341430664,
+    "rpm": 4693,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 53.59
+  },
+  {
+    "speed_kmh": 31.521013259887695,
+    "rpm": 4393,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 53.7
+  },
+  {
+    "speed_kmh": 31.35530662536621,
+    "rpm": 4467,
+    "gear": 1,
+    "throttle": 0.26399996876716614,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 53.81
+  },
+  {
+    "speed_kmh": 31.21764373779297,
+    "rpm": 6185,
+    "gear": 1,
+    "throttle": 0.7080003023147583,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 53.92
+  },
+  {
+    "speed_kmh": 31.1296329498291,
+    "rpm": 5991,
+    "gear": 1,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 54.03
+  },
+  {
+    "speed_kmh": 28.666576385498047,
+    "rpm": 2388,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 54.14
+  },
+  {
+    "speed_kmh": 27.00334358215332,
+    "rpm": 2299,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 54.25
+  },
+  {
+    "speed_kmh": 26.770336151123047,
+    "rpm": 2419,
+    "gear": 2,
+    "throttle": 0.2279999703168869,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 54.36
+  },
+  {
+    "speed_kmh": 25.188373565673828,
+    "rpm": 2620,
+    "gear": 2,
+    "throttle": 0.6720002293586731,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 54.47
+  },
+  {
+    "speed_kmh": 22.216846466064453,
+    "rpm": 2647,
+    "gear": 2,
+    "throttle": 0.6840002536773682,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 54.58
+  },
+  {
+    "speed_kmh": 19.353662490844727,
+    "rpm": 2625,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 54.69
+  },
+  {
+    "speed_kmh": 16.487035751342773,
+    "rpm": 2624,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.08475286513566971,
+    "timestamp": 54.8
+  },
+  {
+    "speed_kmh": 13.683647155761719,
+    "rpm": 2629,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.23467117547988892,
+    "timestamp": 54.91
+  },
+  {
+    "speed_kmh": 10.952812194824219,
+    "rpm": 2625,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.39108410477638245,
+    "timestamp": 55.02
+  },
+  {
+    "speed_kmh": 8.196366310119629,
+    "rpm": 2625,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.5608063340187073,
+    "timestamp": 55.13
+  },
+  {
+    "speed_kmh": 5.42938756942749,
+    "rpm": 2663,
+    "gear": 2,
+    "throttle": 0.7460001707077026,
+    "brake": 0.0,
+    "steer_angle": -0.7494862079620361,
+    "timestamp": 55.24
+  },
+  {
+    "speed_kmh": 2.6056408882141113,
+    "rpm": 2625,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.9410541653633118,
+    "timestamp": 55.35
+  },
+  {
+    "speed_kmh": 0.10647440701723099,
+    "rpm": 2660,
+    "gear": 2,
+    "throttle": 0.7340001463890076,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 55.46
+  },
+  {
+    "speed_kmh": 2.8807499408721924,
+    "rpm": 2625,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 55.57
+  },
+  {
+    "speed_kmh": 5.432965278625488,
+    "rpm": 2626,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 55.69
+  },
+  {
+    "speed_kmh": 7.952202796936035,
+    "rpm": 2626,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 55.8
+  },
+  {
+    "speed_kmh": 10.37413501739502,
+    "rpm": 2627,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 55.91
+  },
+  {
+    "speed_kmh": 12.848063468933105,
+    "rpm": 2627,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 56.02
+  },
+  {
+    "speed_kmh": 15.285839080810547,
+    "rpm": 2628,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 56.13
+  },
+  {
+    "speed_kmh": 15.584321022033691,
+    "rpm": 2572,
+    "gear": 1,
+    "throttle": 0.9980006814002991,
+    "brake": 0.0,
+    "steer_angle": -0.8783868551254272,
+    "timestamp": 56.24
+  },
+  {
+    "speed_kmh": 15.898287773132324,
+    "rpm": 4901,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.5287361741065979,
+    "timestamp": 56.35
+  },
+  {
+    "speed_kmh": 16.058128356933594,
+    "rpm": 6338,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.17908638715744019,
+    "timestamp": 56.46
+  },
+  {
+    "speed_kmh": 16.53109359741211,
+    "rpm": 6248,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 56.58
+  },
+  {
+    "speed_kmh": 17.38749885559082,
+    "rpm": 6489,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 56.69
+  },
+  {
+    "speed_kmh": 18.692949295043945,
+    "rpm": 6459,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 56.8
+  },
+  {
+    "speed_kmh": 20.503217697143555,
+    "rpm": 6485,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.0037577629555016756,
+    "timestamp": 56.91
+  },
+  {
+    "speed_kmh": 22.859756469726562,
+    "rpm": 5926,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.1420266330242157,
+    "timestamp": 57.02
+  },
+  {
+    "speed_kmh": 25.706260681152344,
+    "rpm": 5515,
+    "gear": 3,
+    "throttle": 0.9639999270439148,
+    "brake": 0.0,
+    "steer_angle": -0.2785686254501343,
+    "timestamp": 57.13
+  },
+  {
+    "speed_kmh": 28.52682876586914,
+    "rpm": 3513,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.41322144865989685,
+    "timestamp": 57.24
+  },
+  {
+    "speed_kmh": 31.037458419799805,
+    "rpm": 2303,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.5461612939834595,
+    "timestamp": 57.35
+  },
+  {
+    "speed_kmh": 31.33693504333496,
+    "rpm": 4831,
+    "gear": 3,
+    "throttle": 0.8780004382133484,
+    "brake": 0.0,
+    "steer_angle": -0.6780664920806885,
+    "timestamp": 57.47
+  },
+  {
+    "speed_kmh": 31.34380531311035,
+    "rpm": 6315,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.813610851764679,
+    "timestamp": 57.58
+  },
+  {
+    "speed_kmh": 31.665843963623047,
+    "rpm": 6237,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.6816615462303162,
+    "timestamp": 57.69
+  },
+  {
+    "speed_kmh": 32.62550354003906,
+    "rpm": 6336,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.30996131896972656,
+    "timestamp": 57.8
+  },
+  {
+    "speed_kmh": 34.00444412231445,
+    "rpm": 6033,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.050859663635492325,
+    "timestamp": 57.91
+  },
+  {
+    "speed_kmh": 35.85393524169922,
+    "rpm": 5901,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.18053746223449707,
+    "timestamp": 58.02
+  },
+  {
+    "speed_kmh": 38.24380111694336,
+    "rpm": 5967,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.024846017360687256,
+    "timestamp": 58.13
+  },
+  {
+    "speed_kmh": 41.20332717895508,
+    "rpm": 5374,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 58.24
+  },
+  {
+    "speed_kmh": 44.229801177978516,
+    "rpm": 3454,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 58.35
+  },
+  {
+    "speed_kmh": 47.0711669921875,
+    "rpm": 2418,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 58.46
+  },
+  {
+    "speed_kmh": 47.4798583984375,
+    "rpm": 5217,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.06915926933288574,
+    "timestamp": 58.57
+  },
+  {
+    "speed_kmh": 47.61961364746094,
+    "rpm": 6532,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.19098861515522003,
+    "timestamp": 58.69
+  },
+  {
+    "speed_kmh": 48.07294845581055,
+    "rpm": 6255,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 58.8
+  },
+  {
+    "speed_kmh": 48.92625427246094,
+    "rpm": 6395,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 58.91
+  },
+  {
+    "speed_kmh": 50.2454833984375,
+    "rpm": 6376,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.03577016294002533,
+    "timestamp": 59.02
+  },
+  {
+    "speed_kmh": 52.022438049316406,
+    "rpm": 6315,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.15544427931308746,
+    "timestamp": 59.13
+  },
+  {
+    "speed_kmh": 54.29991149902344,
+    "rpm": 6245,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 59.24
+  },
+  {
+    "speed_kmh": 57.16899871826172,
+    "rpm": 5599,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 59.35
+  },
+  {
+    "speed_kmh": 60.082275390625,
+    "rpm": 2946,
+    "gear": 3,
+    "throttle": 0.9399998784065247,
+    "brake": 0.0,
+    "steer_angle": 0.043388731777668,
+    "timestamp": 59.46
+  },
+  {
+    "speed_kmh": 62.499576568603516,
+    "rpm": 3063,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.15714578330516815,
+    "timestamp": 59.57
+  },
+  {
+    "speed_kmh": 64.96025848388672,
+    "rpm": 3207,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.13231058418750763,
+    "timestamp": 59.68
+  },
+  {
+    "speed_kmh": 67.55793762207031,
+    "rpm": 3320,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 59.79
+  },
+  {
+    "speed_kmh": 70.03935241699219,
+    "rpm": 3426,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 59.9
+  },
+  {
+    "speed_kmh": 72.71759796142578,
+    "rpm": 3532,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 60.01
+  },
+  {
+    "speed_kmh": 75.26981353759766,
+    "rpm": 3728,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.05757354199886322,
+    "timestamp": 60.12
+  },
+  {
+    "speed_kmh": 77.94063568115234,
+    "rpm": 3811,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.1507492959499359,
+    "timestamp": 60.23
+  },
+  {
+    "speed_kmh": 80.57990264892578,
+    "rpm": 3933,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 60.34
+  },
+  {
+    "speed_kmh": 83.25962829589844,
+    "rpm": 4099,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 60.45
+  },
+  {
+    "speed_kmh": 85.96393585205078,
+    "rpm": 4192,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 60.57
+  },
+  {
+    "speed_kmh": 88.50300598144531,
+    "rpm": 4357,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 60.67
+  },
+  {
+    "speed_kmh": 91.23282623291016,
+    "rpm": 4439,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.05600331351161003,
+    "timestamp": 60.79
+  },
+  {
+    "speed_kmh": 93.7433853149414,
+    "rpm": 4599,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.1027936339378357,
+    "timestamp": 60.89
+  },
+  {
+    "speed_kmh": 96.42279815673828,
+    "rpm": 4708,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 61.01
+  },
+  {
+    "speed_kmh": 99.0645523071289,
+    "rpm": 4844,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 61.12
+  },
+  {
+    "speed_kmh": 101.7578125,
+    "rpm": 4945,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.06511076539754868,
+    "timestamp": 61.23
+  },
+  {
+    "speed_kmh": 104.36344909667969,
+    "rpm": 5076,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.07133400440216064,
+    "timestamp": 61.34
+  },
+  {
+    "speed_kmh": 106.9062271118164,
+    "rpm": 5240,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 61.45
+  },
+  {
+    "speed_kmh": 109.3661880493164,
+    "rpm": 5044,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 61.56
+  },
+  {
+    "speed_kmh": 108.82538604736328,
+    "rpm": 5070,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 61.67
+  },
+  {
+    "speed_kmh": 108.8027114868164,
+    "rpm": 5141,
+    "gear": 3,
+    "throttle": 0.3959999084472656,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 61.78
+  },
+  {
+    "speed_kmh": 109.31819152832031,
+    "rpm": 5093,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.058517228811979294,
+    "timestamp": 61.89
+  },
+  {
+    "speed_kmh": 108.80818939208984,
+    "rpm": 5072,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.12853719294071198,
+    "timestamp": 62.0
+  },
+  {
+    "speed_kmh": 108.266357421875,
+    "rpm": 5040,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.19707214832305908,
+    "timestamp": 62.11
+  },
+  {
+    "speed_kmh": 107.58350372314453,
+    "rpm": 5012,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.040597956627607346,
+    "timestamp": 62.22
+  },
+  {
+    "speed_kmh": 107.05542755126953,
+    "rpm": 4983,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 62.33
+  },
+  {
+    "speed_kmh": 106.58123016357422,
+    "rpm": 4967,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.031110292300581932,
+    "timestamp": 62.44
+  },
+  {
+    "speed_kmh": 106.10298156738281,
+    "rpm": 4948,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 62.55
+  },
+  {
+    "speed_kmh": 105.65604400634766,
+    "rpm": 4922,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 62.67
+  },
+  {
+    "speed_kmh": 105.20783233642578,
+    "rpm": 4908,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 62.78
+  },
+  {
+    "speed_kmh": 104.77372741699219,
+    "rpm": 4883,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.07332921028137207,
+    "timestamp": 62.89
+  },
+  {
+    "speed_kmh": 104.26358032226562,
+    "rpm": 4867,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.14705006778240204,
+    "timestamp": 63.0
+  },
+  {
+    "speed_kmh": 103.69253540039062,
+    "rpm": 4832,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.22121597826480865,
+    "timestamp": 63.11
+  },
+  {
+    "speed_kmh": 102.96869659423828,
+    "rpm": 4798,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.2959181070327759,
+    "timestamp": 63.22
+  },
+  {
+    "speed_kmh": 102.08363342285156,
+    "rpm": 4751,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.3713007867336273,
+    "timestamp": 63.33
+  },
+  {
+    "speed_kmh": 101.03321075439453,
+    "rpm": 4699,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.4475054144859314,
+    "timestamp": 63.44
+  },
+  {
+    "speed_kmh": 99.88690185546875,
+    "rpm": 4641,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.526483952999115,
+    "timestamp": 63.55
+  },
+  {
+    "speed_kmh": 98.76644134521484,
+    "rpm": 4585,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.6186379194259644,
+    "timestamp": 63.66
+  },
+  {
+    "speed_kmh": 97.41633605957031,
+    "rpm": 4536,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.7138994932174683,
+    "timestamp": 63.77
+  },
+  {
+    "speed_kmh": 96.16179656982422,
+    "rpm": 4473,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.8097242116928101,
+    "timestamp": 63.88
+  },
+  {
+    "speed_kmh": 94.8703842163086,
+    "rpm": 4419,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 63.99
+  },
+  {
+    "speed_kmh": 93.58940124511719,
+    "rpm": 4361,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 64.11
+  },
+  {
+    "speed_kmh": 92.33878326416016,
+    "rpm": 4303,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 64.22
+  },
+  {
+    "speed_kmh": 91.03639221191406,
+    "rpm": 4246,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 64.33
+  },
+  {
+    "speed_kmh": 89.90856170654297,
+    "rpm": 4178,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 64.44
+  },
+  {
+    "speed_kmh": 88.15272521972656,
+    "rpm": 4120,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 64.55
+  },
+  {
+    "speed_kmh": 86.49758911132812,
+    "rpm": 4017,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 64.66
+  },
+  {
+    "speed_kmh": 84.49259948730469,
+    "rpm": 3928,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 64.77
+  },
+  {
+    "speed_kmh": 81.45201110839844,
+    "rpm": 3815,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 64.88
+  },
+  {
+    "speed_kmh": 78.07980346679688,
+    "rpm": 3629,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 64.99
+  },
+  {
+    "speed_kmh": 74.76849365234375,
+    "rpm": 3474,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 65.11
+  },
+  {
+    "speed_kmh": 71.30037689208984,
+    "rpm": 3351,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 65.22
+  },
+  {
+    "speed_kmh": 67.37998962402344,
+    "rpm": 3163,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 65.33
+  },
+  {
+    "speed_kmh": 63.158058166503906,
+    "rpm": 2956,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 65.44
+  },
+  {
+    "speed_kmh": 59.17365264892578,
+    "rpm": 2781,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 65.55
+  },
+  {
+    "speed_kmh": 55.595802307128906,
+    "rpm": 2582,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 65.66
+  },
+  {
+    "speed_kmh": 51.85914993286133,
+    "rpm": 2440,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 65.77
+  },
+  {
+    "speed_kmh": 48.58134841918945,
+    "rpm": 2297,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 65.88
+  },
+  {
+    "speed_kmh": 45.393577575683594,
+    "rpm": 2273,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 65.99
+  },
+  {
+    "speed_kmh": 42.442649841308594,
+    "rpm": 2926,
+    "gear": 3,
+    "throttle": 0.419999897480011,
+    "brake": 0.0,
+    "steer_angle": 0.5975993871688843,
+    "timestamp": 66.11
+  },
+  {
+    "speed_kmh": 40.617000579833984,
+    "rpm": 5131,
+    "gear": 3,
+    "throttle": 0.8640006184577942,
+    "brake": 0.0,
+    "steer_angle": 0.2479494959115982,
+    "timestamp": 66.22
+  },
+  {
+    "speed_kmh": 39.337188720703125,
+    "rpm": 6353,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 66.33
+  },
+  {
+    "speed_kmh": 38.77620315551758,
+    "rpm": 6261,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 66.44
+  },
+  {
+    "speed_kmh": 38.7179069519043,
+    "rpm": 6099,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 66.55
+  },
+  {
+    "speed_kmh": 39.115440368652344,
+    "rpm": 6141,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 66.66
+  },
+  {
+    "speed_kmh": 39.620792388916016,
+    "rpm": 6022,
+    "gear": 3,
+    "throttle": 0.7839995622634888,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 66.77
+  },
+  {
+    "speed_kmh": 40.65361022949219,
+    "rpm": 4406,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 66.88
+  },
+  {
+    "speed_kmh": 41.61513137817383,
+    "rpm": 4025,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 66.99
+  },
+  {
+    "speed_kmh": 42.912723541259766,
+    "rpm": 3653,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 67.1
+  },
+  {
+    "speed_kmh": 44.44286346435547,
+    "rpm": 3269,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.023419208824634552,
+    "timestamp": 67.21
+  },
+  {
+    "speed_kmh": 45.948455810546875,
+    "rpm": 2794,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.1466577649116516,
+    "timestamp": 67.32
+  },
+  {
+    "speed_kmh": 47.146305084228516,
+    "rpm": 2377,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0777694582939148,
+    "timestamp": 67.44
+  },
+  {
+    "speed_kmh": 47.97592544555664,
+    "rpm": 2383,
+    "gear": 3,
+    "throttle": 0.8300003409385681,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 67.55
+  },
+  {
+    "speed_kmh": 49.39729690551758,
+    "rpm": 2515,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 67.66
+  },
+  {
+    "speed_kmh": 50.49631881713867,
+    "rpm": 2466,
+    "gear": 3,
+    "throttle": 0.8439996838569641,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 67.77
+  },
+  {
+    "speed_kmh": 51.96476364135742,
+    "rpm": 2568,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 67.88
+  },
+  {
+    "speed_kmh": 53.6234130859375,
+    "rpm": 2633,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 67.99
+  },
+  {
+    "speed_kmh": 55.401268005371094,
+    "rpm": 2780,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 68.11
+  },
+  {
+    "speed_kmh": 56.623233795166016,
+    "rpm": 2915,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 68.22
+  },
+  {
+    "speed_kmh": 57.91497802734375,
+    "rpm": 2923,
+    "gear": 3,
+    "throttle": 0.9279998540878296,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 68.33
+  },
+  {
+    "speed_kmh": 59.73171615600586,
+    "rpm": 2937,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 68.44
+  },
+  {
+    "speed_kmh": 62.12877655029297,
+    "rpm": 3051,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.09537418931722641,
+    "timestamp": 68.55
+  },
+  {
+    "speed_kmh": 64.48717498779297,
+    "rpm": 3231,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.20490649342536926,
+    "timestamp": 68.66
+  },
+  {
+    "speed_kmh": 65.93019104003906,
+    "rpm": 3314,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.26358678936958313,
+    "timestamp": 68.77
+  },
+  {
+    "speed_kmh": 68.0341567993164,
+    "rpm": 3371,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 68.88
+  },
+  {
+    "speed_kmh": 70.66483306884766,
+    "rpm": 3472,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 68.99
+  },
+  {
+    "speed_kmh": 73.31122589111328,
+    "rpm": 3586,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.06397819519042969,
+    "timestamp": 69.1
+  },
+  {
+    "speed_kmh": 75.82450866699219,
+    "rpm": 3776,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.07197000086307526,
+    "timestamp": 69.21
+  },
+  {
+    "speed_kmh": 78.53567504882812,
+    "rpm": 3839,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 69.32
+  },
+  {
+    "speed_kmh": 81.20256805419922,
+    "rpm": 4019,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.022329561412334442,
+    "timestamp": 69.43
+  },
+  {
+    "speed_kmh": 83.87986755371094,
+    "rpm": 4112,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.12480689585208893,
+    "timestamp": 69.55
+  },
+  {
+    "speed_kmh": 86.3952865600586,
+    "rpm": 4285,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.2260059118270874,
+    "timestamp": 69.66
+  },
+  {
+    "speed_kmh": 88.84243774414062,
+    "rpm": 4457,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.010161958634853363,
+    "timestamp": 69.77
+  },
+  {
+    "speed_kmh": 91.45698547363281,
+    "rpm": 4555,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 69.88
+  },
+  {
+    "speed_kmh": 94.10767364501953,
+    "rpm": 4646,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 69.99
+  },
+  {
+    "speed_kmh": 96.67300415039062,
+    "rpm": 4799,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 70.1
+  },
+  {
+    "speed_kmh": 99.45990753173828,
+    "rpm": 4834,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 70.21
+  },
+  {
+    "speed_kmh": 102.04818725585938,
+    "rpm": 4995,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 70.32
+  },
+  {
+    "speed_kmh": 104.77159118652344,
+    "rpm": 5104,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0664094090461731,
+    "timestamp": 70.44
+  },
+  {
+    "speed_kmh": 107.31236267089844,
+    "rpm": 5251,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 70.55
+  },
+  {
+    "speed_kmh": 109.88766479492188,
+    "rpm": 5346,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 70.66
+  },
+  {
+    "speed_kmh": 112.42391204833984,
+    "rpm": 5454,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 70.77
+  },
+  {
+    "speed_kmh": 114.85413360595703,
+    "rpm": 5602,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 70.88
+  },
+  {
+    "speed_kmh": 117.37216186523438,
+    "rpm": 5654,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.025941619649529457,
+    "timestamp": 70.99
+  },
+  {
+    "speed_kmh": 119.68156433105469,
+    "rpm": 5810,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 71.1
+  },
+  {
+    "speed_kmh": 122.07300567626953,
+    "rpm": 5909,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 71.22
+  },
+  {
+    "speed_kmh": 124.36678314208984,
+    "rpm": 6002,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 71.33
+  },
+  {
+    "speed_kmh": 126.60569763183594,
+    "rpm": 6092,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 71.44
+  },
+  {
+    "speed_kmh": 128.72743225097656,
+    "rpm": 6227,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 71.55
+  },
+  {
+    "speed_kmh": 130.91737365722656,
+    "rpm": 6276,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 71.66
+  },
+  {
+    "speed_kmh": 132.9519500732422,
+    "rpm": 6387,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.030248047783970833,
+    "timestamp": 71.77
+  },
+  {
+    "speed_kmh": 132.98037719726562,
+    "rpm": 5068,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 71.88
+  },
+  {
+    "speed_kmh": 132.87376403808594,
+    "rpm": 4832,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 72.0
+  },
+  {
+    "speed_kmh": 133.68048095703125,
+    "rpm": 4999,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 72.11
+  },
+  {
+    "speed_kmh": 133.5691680908203,
+    "rpm": 4852,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 72.22
+  },
+  {
+    "speed_kmh": 133.0760955810547,
+    "rpm": 4842,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 72.33
+  },
+  {
+    "speed_kmh": 132.6076202392578,
+    "rpm": 4822,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 72.44
+  },
+  {
+    "speed_kmh": 132.1453094482422,
+    "rpm": 4807,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.041809193789958954,
+    "timestamp": 72.55
+  },
+  {
+    "speed_kmh": 131.6530303955078,
+    "rpm": 4789,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.09542787075042725,
+    "timestamp": 72.66
+  },
+  {
+    "speed_kmh": 131.0795440673828,
+    "rpm": 4766,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.15084466338157654,
+    "timestamp": 72.78
+  },
+  {
+    "speed_kmh": 130.55894470214844,
+    "rpm": 4739,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 72.89
+  },
+  {
+    "speed_kmh": 130.0265350341797,
+    "rpm": 4730,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 73.0
+  },
+  {
+    "speed_kmh": 129.57432556152344,
+    "rpm": 4710,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 73.11
+  },
+  {
+    "speed_kmh": 129.1206512451172,
+    "rpm": 4698,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 73.22
+  },
+  {
+    "speed_kmh": 128.6917266845703,
+    "rpm": 4680,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0315735787153244,
+    "timestamp": 73.33
+  },
+  {
+    "speed_kmh": 128.22325134277344,
+    "rpm": 4663,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.08895006775856018,
+    "timestamp": 73.44
+  },
+  {
+    "speed_kmh": 127.71302795410156,
+    "rpm": 4644,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.145143523812294,
+    "timestamp": 73.55
+  },
+  {
+    "speed_kmh": 127.10520935058594,
+    "rpm": 4622,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.2001715898513794,
+    "timestamp": 73.66
+  },
+  {
+    "speed_kmh": 126.34194946289062,
+    "rpm": 4587,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.2572018802165985,
+    "timestamp": 73.77
+  },
+  {
+    "speed_kmh": 125.38973236083984,
+    "rpm": 4553,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.31480851769447327,
+    "timestamp": 73.88
+  },
+  {
+    "speed_kmh": 124.30975341796875,
+    "rpm": 4511,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.37153390049934387,
+    "timestamp": 73.99
+  },
+  {
+    "speed_kmh": 123.17288208007812,
+    "rpm": 4463,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.17644715309143066,
+    "timestamp": 74.1
+  },
+  {
+    "speed_kmh": 122.30632781982422,
+    "rpm": 4434,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 74.21
+  },
+  {
+    "speed_kmh": 121.5911865234375,
+    "rpm": 4419,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 74.32
+  },
+  {
+    "speed_kmh": 121.05088806152344,
+    "rpm": 4406,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.019756760448217392,
+    "timestamp": 74.43
+  },
+  {
+    "speed_kmh": 120.6120376586914,
+    "rpm": 4392,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0792330726981163,
+    "timestamp": 74.54
+  },
+  {
+    "speed_kmh": 120.14080810546875,
+    "rpm": 4373,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.14068059623241425,
+    "timestamp": 74.65
+  },
+  {
+    "speed_kmh": 119.55072021484375,
+    "rpm": 4353,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.20250874757766724,
+    "timestamp": 74.76
+  },
+  {
+    "speed_kmh": 118.85039520263672,
+    "rpm": 4318,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.26481035351753235,
+    "timestamp": 74.87
+  },
+  {
+    "speed_kmh": 117.94839477539062,
+    "rpm": 4287,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.32768160104751587,
+    "timestamp": 74.99
+  },
+  {
+    "speed_kmh": 116.87206268310547,
+    "rpm": 4242,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.3740110397338867,
+    "timestamp": 75.1
+  },
+  {
+    "speed_kmh": 115.75660705566406,
+    "rpm": 4198,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.4315233528614044,
+    "timestamp": 75.21
+  },
+  {
+    "speed_kmh": 114.5761489868164,
+    "rpm": 4156,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.49681970477104187,
+    "timestamp": 75.32
+  },
+  {
+    "speed_kmh": 113.37944030761719,
+    "rpm": 4116,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.5612300038337708,
+    "timestamp": 75.43
+  },
+  {
+    "speed_kmh": 112.17941284179688,
+    "rpm": 4074,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.6283589005470276,
+    "timestamp": 75.54
+  },
+  {
+    "speed_kmh": 110.99337005615234,
+    "rpm": 4035,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.696411669254303,
+    "timestamp": 75.65
+  },
+  {
+    "speed_kmh": 109.76841735839844,
+    "rpm": 3994,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.765397846698761,
+    "timestamp": 75.76
+  },
+  {
+    "speed_kmh": 108.52082824707031,
+    "rpm": 3948,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.8353570699691772,
+    "timestamp": 75.87
+  },
+  {
+    "speed_kmh": 107.26461029052734,
+    "rpm": 3900,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 75.98
+  },
+  {
+    "speed_kmh": 105.94061279296875,
+    "rpm": 3854,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.7865997552871704,
+    "timestamp": 76.1
+  },
+  {
+    "speed_kmh": 105.01256561279297,
+    "rpm": 3874,
+    "gear": 4,
+    "throttle": 0.32399994134902954,
+    "brake": 0.0,
+    "steer_angle": 0.4369492828845978,
+    "timestamp": 76.2
+  },
+  {
+    "speed_kmh": 105.31742095947266,
+    "rpm": 3973,
+    "gear": 4,
+    "throttle": 0.7560003995895386,
+    "brake": 0.0,
+    "steer_angle": 0.0967494398355484,
+    "timestamp": 76.31
+  },
+  {
+    "speed_kmh": 107.00406646728516,
+    "rpm": 4049,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 76.43
+  },
+  {
+    "speed_kmh": 108.98336029052734,
+    "rpm": 4095,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 76.53
+  },
+  {
+    "speed_kmh": 110.96349334716797,
+    "rpm": 4157,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.04288480430841446,
+    "timestamp": 76.64
+  },
+  {
+    "speed_kmh": 112.9671401977539,
+    "rpm": 4243,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.11059559881687164,
+    "timestamp": 76.75
+  },
+  {
+    "speed_kmh": 114.96163940429688,
+    "rpm": 4314,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 76.87
+  },
+  {
+    "speed_kmh": 116.97645568847656,
+    "rpm": 4385,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 76.98
+  },
+  {
+    "speed_kmh": 119.01420593261719,
+    "rpm": 4446,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 77.09
+  },
+  {
+    "speed_kmh": 120.97655487060547,
+    "rpm": 4565,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 77.2
+  },
+  {
+    "speed_kmh": 123.05199432373047,
+    "rpm": 4590,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 77.31
+  },
+  {
+    "speed_kmh": 125.03361511230469,
+    "rpm": 4684,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 77.42
+  },
+  {
+    "speed_kmh": 127.02360534667969,
+    "rpm": 4761,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 77.53
+  },
+  {
+    "speed_kmh": 129.0233154296875,
+    "rpm": 4826,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 77.64
+  },
+  {
+    "speed_kmh": 130.9718780517578,
+    "rpm": 4889,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.0265236534178257,
+    "timestamp": 77.75
+  },
+  {
+    "speed_kmh": 132.8394775390625,
+    "rpm": 5031,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.058342788368463516,
+    "timestamp": 77.86
+  },
+  {
+    "speed_kmh": 134.9076690673828,
+    "rpm": 5032,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 77.97
+  },
+  {
+    "speed_kmh": 136.77244567871094,
+    "rpm": 5132,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 78.08
+  },
+  {
+    "speed_kmh": 138.77552795410156,
+    "rpm": 5184,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 78.19
+  },
+  {
+    "speed_kmh": 140.63514709472656,
+    "rpm": 5253,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 78.3
+  },
+  {
+    "speed_kmh": 142.54055786132812,
+    "rpm": 5327,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 78.41
+  },
+  {
+    "speed_kmh": 144.41885375976562,
+    "rpm": 5377,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 78.53
+  },
+  {
+    "speed_kmh": 146.30642700195312,
+    "rpm": 5465,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 78.64
+  },
+  {
+    "speed_kmh": 148.08486938476562,
+    "rpm": 5529,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 78.75
+  },
+  {
+    "speed_kmh": 149.8994140625,
+    "rpm": 5581,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.011672908440232277,
+    "timestamp": 78.86
+  },
+  {
+    "speed_kmh": 151.65960693359375,
+    "rpm": 5654,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.05426457151770592,
+    "timestamp": 78.97
+  },
+  {
+    "speed_kmh": 153.3717803955078,
+    "rpm": 5716,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 79.08
+  },
+  {
+    "speed_kmh": 155.07138061523438,
+    "rpm": 5759,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 79.19
+  },
+  {
+    "speed_kmh": 156.72218322753906,
+    "rpm": 5838,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.01718517765402794,
+    "timestamp": 79.3
+  },
+  {
+    "speed_kmh": 158.33123779296875,
+    "rpm": 5891,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.05529211834073067,
+    "timestamp": 79.41
+  },
+  {
+    "speed_kmh": 159.9095001220703,
+    "rpm": 5949,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.09368858486413956,
+    "timestamp": 79.52
+  },
+  {
+    "speed_kmh": 161.34088134765625,
+    "rpm": 6024,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.13136497139930725,
+    "timestamp": 79.63
+  },
+  {
+    "speed_kmh": 162.62991333007812,
+    "rpm": 6085,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.1360672265291214,
+    "timestamp": 79.74
+  },
+  {
+    "speed_kmh": 163.9657440185547,
+    "rpm": 6135,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 79.85
+  },
+  {
+    "speed_kmh": 165.4097137451172,
+    "rpm": 6160,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 79.96
+  },
+  {
+    "speed_kmh": 166.84133911132812,
+    "rpm": 6190,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 80.07
+  },
+  {
+    "speed_kmh": 168.30247497558594,
+    "rpm": 6238,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 80.18
+  },
+  {
+    "speed_kmh": 169.76058959960938,
+    "rpm": 6289,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.032040901482105255,
+    "timestamp": 80.29
+  },
+  {
+    "speed_kmh": 171.14085388183594,
+    "rpm": 6355,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.06532542407512665,
+    "timestamp": 80.4
+  },
+  {
+    "speed_kmh": 172.4737091064453,
+    "rpm": 6356,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.09891995787620544,
+    "timestamp": 80.52
+  },
+  {
+    "speed_kmh": 172.1692657470703,
+    "rpm": 5047,
+    "gear": 5,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 80.63
+  },
+  {
+    "speed_kmh": 171.60752868652344,
+    "rpm": 4964,
+    "gear": 5,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 80.74
+  },
+  {
+    "speed_kmh": 171.95201110839844,
+    "rpm": 5084,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.024844372645020485,
+    "timestamp": 80.84
+  },
+  {
+    "speed_kmh": 173.30508422851562,
+    "rpm": 5114,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.05809265375137329,
+    "timestamp": 80.96
+  },
+  {
+    "speed_kmh": 174.5401611328125,
+    "rpm": 5174,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.08993393927812576,
+    "timestamp": 81.07
+  },
+  {
+    "speed_kmh": 175.78277587890625,
+    "rpm": 5186,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 81.18
+  },
+  {
+    "speed_kmh": 176.9955291748047,
+    "rpm": 5233,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 81.29
+  },
+  {
+    "speed_kmh": 178.2749786376953,
+    "rpm": 5250,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.014715081080794334,
+    "timestamp": 81.4
+  },
+  {
+    "speed_kmh": 179.5283203125,
+    "rpm": 5296,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.044595930725336075,
+    "timestamp": 81.51
+  },
+  {
+    "speed_kmh": 180.7843017578125,
+    "rpm": 5333,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 81.62
+  },
+  {
+    "speed_kmh": 182.01219177246094,
+    "rpm": 5358,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 81.73
+  },
+  {
+    "speed_kmh": 183.2196807861328,
+    "rpm": 5403,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.00765648391097784,
+    "timestamp": 81.85
+  },
+  {
+    "speed_kmh": 184.4346160888672,
+    "rpm": 5436,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.03570683300495148,
+    "timestamp": 81.96
+  },
+  {
+    "speed_kmh": 185.6048126220703,
+    "rpm": 5468,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.06333209574222565,
+    "timestamp": 82.07
+  },
+  {
+    "speed_kmh": 186.71592712402344,
+    "rpm": 5504,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0905471220612526,
+    "timestamp": 82.18
+  },
+  {
+    "speed_kmh": 187.73226928710938,
+    "rpm": 5542,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 82.29
+  },
+  {
+    "speed_kmh": 188.8307647705078,
+    "rpm": 5579,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 82.4
+  },
+  {
+    "speed_kmh": 189.96316528320312,
+    "rpm": 5604,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 82.51
+  },
+  {
+    "speed_kmh": 191.1326904296875,
+    "rpm": 5622,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 82.62
+  },
+  {
+    "speed_kmh": 192.22718811035156,
+    "rpm": 5653,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 82.73
+  },
+  {
+    "speed_kmh": 193.36624145507812,
+    "rpm": 5690,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 82.84
+  },
+  {
+    "speed_kmh": 194.4380340576172,
+    "rpm": 5746,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 82.95
+  },
+  {
+    "speed_kmh": 195.5369415283203,
+    "rpm": 5745,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 83.06
+  },
+  {
+    "speed_kmh": 196.6273651123047,
+    "rpm": 5789,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 83.17
+  },
+  {
+    "speed_kmh": 197.6682891845703,
+    "rpm": 5811,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 83.28
+  },
+  {
+    "speed_kmh": 198.71165466308594,
+    "rpm": 5840,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 83.39
+  },
+  {
+    "speed_kmh": 199.7384033203125,
+    "rpm": 5866,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 83.5
+  },
+  {
+    "speed_kmh": 200.75079345703125,
+    "rpm": 5905,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 83.61
+  },
+  {
+    "speed_kmh": 201.74118041992188,
+    "rpm": 5935,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 83.73
+  },
+  {
+    "speed_kmh": 202.72889709472656,
+    "rpm": 5949,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 83.84
+  },
+  {
+    "speed_kmh": 203.67115783691406,
+    "rpm": 6006,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 83.95
+  },
+  {
+    "speed_kmh": 204.6554718017578,
+    "rpm": 6010,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 84.06
+  },
+  {
+    "speed_kmh": 205.6278076171875,
+    "rpm": 6047,
+    "gear": 5,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 84.17
+  },
+  {
+    "speed_kmh": 206.32406616210938,
+    "rpm": 5966,
+    "gear": 5,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 84.28
+  },
+  {
+    "speed_kmh": 205.42616271972656,
+    "rpm": 5940,
+    "gear": 5,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 84.39
+  },
+  {
+    "speed_kmh": 203.62074279785156,
+    "rpm": 5790,
+    "gear": 5,
+    "throttle": 0.0,
+    "brake": 0.9665896892547607,
+    "steer_angle": -0.0167427696287632,
+    "timestamp": 84.5
+  },
+  {
+    "speed_kmh": 196.293701171875,
+    "rpm": 5537,
+    "gear": 5,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 84.61
+  },
+  {
+    "speed_kmh": 189.3790740966797,
+    "rpm": 5355,
+    "gear": 5,
+    "throttle": 0.0,
+    "brake": 0.9906863570213318,
+    "steer_angle": -0.0021120787132531404,
+    "timestamp": 84.72
+  },
+  {
+    "speed_kmh": 181.91331481933594,
+    "rpm": 5135,
+    "gear": 5,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": -0.03030157834291458,
+    "timestamp": 84.84
+  },
+  {
+    "speed_kmh": 174.74392700195312,
+    "rpm": 4952,
+    "gear": 5,
+    "throttle": 0.0,
+    "brake": 0.9568957686424255,
+    "steer_angle": -0.06047243997454643,
+    "timestamp": 84.95
+  },
+  {
+    "speed_kmh": 167.73995971679688,
+    "rpm": 4721,
+    "gear": 5,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": -0.09256362169981003,
+    "timestamp": 85.06
+  },
+  {
+    "speed_kmh": 161.3580322265625,
+    "rpm": 4511,
+    "gear": 5,
+    "throttle": 0.0,
+    "brake": 0.9302393794059753,
+    "steer_angle": -0.1285489797592163,
+    "timestamp": 85.17
+  },
+  {
+    "speed_kmh": 154.3041229248047,
+    "rpm": 4323,
+    "gear": 5,
+    "throttle": 0.0,
+    "brake": 0.9713002443313599,
+    "steer_angle": -0.1686786413192749,
+    "timestamp": 85.28
+  },
+  {
+    "speed_kmh": 148.5216064453125,
+    "rpm": 4122,
+    "gear": 5,
+    "throttle": 0.0,
+    "brake": 0.8681408166885376,
+    "steer_angle": -0.21104834973812103,
+    "timestamp": 85.39
+  },
+  {
+    "speed_kmh": 143.96121215820312,
+    "rpm": 3837,
+    "gear": 5,
+    "throttle": 0.0,
+    "brake": 0.009999999776482582,
+    "steer_angle": -0.25624212622642517,
+    "timestamp": 85.5
+  },
+  {
+    "speed_kmh": 138.7825164794922,
+    "rpm": 4501,
+    "gear": 1,
+    "throttle": 0.3272727131843567,
+    "brake": 0.959200382232666,
+    "steer_angle": -0.30396392941474915,
+    "timestamp": 85.61
+  },
+  {
+    "speed_kmh": 130.3946990966797,
+    "rpm": 4506,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.9481543898582458,
+    "steer_angle": -0.3559560775756836,
+    "timestamp": 85.73
+  },
+  {
+    "speed_kmh": 126.19890594482422,
+    "rpm": 4225,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.32325875759124756,
+    "steer_angle": -0.41231924295425415,
+    "timestamp": 85.84
+  },
+  {
+    "speed_kmh": 123.53941345214844,
+    "rpm": 3701,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.9456749558448792,
+    "steer_angle": -0.47044268250465393,
+    "timestamp": 85.95
+  },
+  {
+    "speed_kmh": 117.98953247070312,
+    "rpm": 4005,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": -0.5317025780677795,
+    "timestamp": 86.06
+  },
+  {
+    "speed_kmh": 110.0860824584961,
+    "rpm": 3847,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": -0.5717045068740845,
+    "timestamp": 86.17
+  },
+  {
+    "speed_kmh": 100.01776885986328,
+    "rpm": 3570,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.6928370594978333,
+    "steer_angle": -0.637736976146698,
+    "timestamp": 86.28
+  },
+  {
+    "speed_kmh": 91.18812561035156,
+    "rpm": 4621,
+    "gear": 1,
+    "throttle": 0.19090908765792847,
+    "brake": 0.8120064735412598,
+    "steer_angle": -0.7341485023498535,
+    "timestamp": 86.39
+  },
+  {
+    "speed_kmh": 83.66756439208984,
+    "rpm": 3877,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.5904309749603271,
+    "steer_angle": -0.834359884262085,
+    "timestamp": 86.5
+  },
+  {
+    "speed_kmh": 75.44634246826172,
+    "rpm": 3394,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.7629208564758301,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 86.61
+  },
+  {
+    "speed_kmh": 68.34591674804688,
+    "rpm": 3126,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.644439160823822,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 86.72
+  },
+  {
+    "speed_kmh": 61.525489807128906,
+    "rpm": 2776,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.7678370475769043,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 86.83
+  },
+  {
+    "speed_kmh": 54.9516716003418,
+    "rpm": 2403,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.8017953038215637,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 86.94
+  },
+  {
+    "speed_kmh": 48.17302703857422,
+    "rpm": 2275,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.7951306104660034,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 87.05
+  },
+  {
+    "speed_kmh": 42.08340835571289,
+    "rpm": 2254,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.9774983525276184,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 87.17
+  },
+  {
+    "speed_kmh": 35.69049072265625,
+    "rpm": 2236,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.686874270439148,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 87.28
+  },
+  {
+    "speed_kmh": 30.572080612182617,
+    "rpm": 2220,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.6474711298942566,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 87.39
+  },
+  {
+    "speed_kmh": 25.53072166442871,
+    "rpm": 2206,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.7936478853225708,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 87.49
+  },
+  {
+    "speed_kmh": 20.435361862182617,
+    "rpm": 2193,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.7362184524536133,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 87.61
+  },
+  {
+    "speed_kmh": 14.97988510131836,
+    "rpm": 2182,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.8036004304885864,
+    "steer_angle": -0.9837138056755066,
+    "timestamp": 87.72
+  },
+  {
+    "speed_kmh": 9.971552848815918,
+    "rpm": 2172,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.7862521409988403,
+    "steer_angle": -1.0,
+    "timestamp": 87.83
+  },
+  {
+    "speed_kmh": 5.273453712463379,
+    "rpm": 2164,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.7643216252326965,
+    "steer_angle": -1.0,
+    "timestamp": 87.94
+  },
+  {
+    "speed_kmh": 1.6592085361480713,
+    "rpm": 2156,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 88.05
+  },
+  {
+    "speed_kmh": 2.147655725479126,
+    "rpm": 2149,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 88.16
+  },
+  {
+    "speed_kmh": 1.6254510879516602,
+    "rpm": 2462,
+    "gear": 2,
+    "throttle": 0.32399994134902954,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 88.27
+  },
+  {
+    "speed_kmh": 2.948573589324951,
+    "rpm": 2638,
+    "gear": 2,
+    "throttle": 0.6720002293586731,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 88.38
+  },
+  {
+    "speed_kmh": 4.766500949859619,
+    "rpm": 2626,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 88.49
+  },
+  {
+    "speed_kmh": 6.372396469116211,
+    "rpm": 2629,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 88.6
+  },
+  {
+    "speed_kmh": 7.92009973526001,
+    "rpm": 2637,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 88.71
+  },
+  {
+    "speed_kmh": 9.278202056884766,
+    "rpm": 2703,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 88.82
+  },
+  {
+    "speed_kmh": 10.582840919494629,
+    "rpm": 3023,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 88.94
+  },
+  {
+    "speed_kmh": 11.812572479248047,
+    "rpm": 3166,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 89.04
+  },
+  {
+    "speed_kmh": 12.965703964233398,
+    "rpm": 3493,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 89.15
+  },
+  {
+    "speed_kmh": 14.023948669433594,
+    "rpm": 3844,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 89.27
+  },
+  {
+    "speed_kmh": 14.951886177062988,
+    "rpm": 4295,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 89.38
+  },
+  {
+    "speed_kmh": 15.953874588012695,
+    "rpm": 4682,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.9769192934036255,
+    "timestamp": 89.48
+  },
+  {
+    "speed_kmh": 16.996440887451172,
+    "rpm": 4994,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.9348261952400208,
+    "timestamp": 89.59
+  },
+  {
+    "speed_kmh": 17.972318649291992,
+    "rpm": 5306,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 89.71
+  },
+  {
+    "speed_kmh": 18.89665985107422,
+    "rpm": 5556,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 89.82
+  },
+  {
+    "speed_kmh": 19.749717712402344,
+    "rpm": 5764,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 89.93
+  },
+  {
+    "speed_kmh": 20.489028930664062,
+    "rpm": 5927,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 90.04
+  },
+  {
+    "speed_kmh": 21.1116886138916,
+    "rpm": 6071,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 90.15
+  },
+  {
+    "speed_kmh": 21.572193145751953,
+    "rpm": 6202,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.7582497000694275,
+    "timestamp": 90.26
+  },
+  {
+    "speed_kmh": 22.19783592224121,
+    "rpm": 6313,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.408599317073822,
+    "timestamp": 90.37
+  },
+  {
+    "speed_kmh": 22.800432205200195,
+    "rpm": 6392,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.06839942932128906,
+    "timestamp": 90.48
+  },
+  {
+    "speed_kmh": 23.21680450439453,
+    "rpm": 6470,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 90.59
+  },
+  {
+    "speed_kmh": 23.35162925720215,
+    "rpm": 6164,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 90.7
+  },
+  {
+    "speed_kmh": 23.347888946533203,
+    "rpm": 6302,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.04819094017148018,
+    "timestamp": 90.82
+  },
+  {
+    "speed_kmh": 23.35452651977539,
+    "rpm": 6384,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.18534518778324127,
+    "timestamp": 90.93
+  },
+  {
+    "speed_kmh": 23.210229873657227,
+    "rpm": 5470,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.3225415050983429,
+    "timestamp": 91.04
+  },
+  {
+    "speed_kmh": 22.62131118774414,
+    "rpm": 3989,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.45995908975601196,
+    "timestamp": 91.15
+  },
+  {
+    "speed_kmh": 21.36321258544922,
+    "rpm": 2770,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.597616970539093,
+    "timestamp": 91.26
+  },
+  {
+    "speed_kmh": 19.561538696289062,
+    "rpm": 2322,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.7366586923599243,
+    "timestamp": 91.37
+  },
+  {
+    "speed_kmh": 17.13727378845215,
+    "rpm": 2289,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.8774480819702148,
+    "timestamp": 91.48
+  },
+  {
+    "speed_kmh": 14.813733100891113,
+    "rpm": 2266,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 1.0,
+    "timestamp": 91.59
+  },
+  {
+    "speed_kmh": 12.579681396484375,
+    "rpm": 2247,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 1.0,
+    "timestamp": 91.7
+  },
+  {
+    "speed_kmh": 10.643122673034668,
+    "rpm": 2230,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 1.0,
+    "timestamp": 91.81
+  },
+  {
+    "speed_kmh": 8.996581077575684,
+    "rpm": 2214,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 1.0,
+    "timestamp": 91.92
+  },
+  {
+    "speed_kmh": 7.736446857452393,
+    "rpm": 2201,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 1.0,
+    "timestamp": 92.03
+  },
+  {
+    "speed_kmh": 6.970420837402344,
+    "rpm": 2189,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 1.0,
+    "timestamp": 92.14
+  },
+  {
+    "speed_kmh": 6.700627326965332,
+    "rpm": 2178,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 1.0,
+    "timestamp": 92.25
+  },
+  {
+    "speed_kmh": 6.493661880493164,
+    "rpm": 2169,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 1.0,
+    "timestamp": 92.36
+  },
+  {
+    "speed_kmh": 6.269848823547363,
+    "rpm": 2161,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 1.0,
+    "timestamp": 92.47
+  },
+  {
+    "speed_kmh": 6.093357086181641,
+    "rpm": 2154,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 1.0,
+    "timestamp": 92.59
+  },
+  {
+    "speed_kmh": 5.906747817993164,
+    "rpm": 2147,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 1.0,
+    "timestamp": 92.7
+  },
+  {
+    "speed_kmh": 5.752318382263184,
+    "rpm": 2141,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 1.0,
+    "timestamp": 92.81
+  },
+  {
+    "speed_kmh": 5.5989484786987305,
+    "rpm": 2137,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 1.0,
+    "timestamp": 92.92
+  },
+  {
+    "speed_kmh": 5.462409973144531,
+    "rpm": 2132,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 1.0,
+    "timestamp": 93.03
+  },
+  {
+    "speed_kmh": 5.333030700683594,
+    "rpm": 2128,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 1.0,
+    "timestamp": 93.14
+  },
+  {
+    "speed_kmh": 5.213883399963379,
+    "rpm": 2125,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 1.0,
+    "timestamp": 93.25
+  },
+  {
+    "speed_kmh": 5.1059956550598145,
+    "rpm": 2122,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 1.0,
+    "timestamp": 93.36
+  },
+  {
+    "speed_kmh": 5.003252029418945,
+    "rpm": 2119,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 1.0,
+    "timestamp": 93.47
+  },
+  {
+    "speed_kmh": 4.908168792724609,
+    "rpm": 2128,
+    "gear": 2,
+    "throttle": 0.04800000041723251,
+    "brake": 0.0,
+    "steer_angle": 1.0,
+    "timestamp": 93.58
+  },
+  {
+    "speed_kmh": 5.284010410308838,
+    "rpm": 2547,
+    "gear": 2,
+    "throttle": 0.4799998700618744,
+    "brake": 0.0,
+    "steer_angle": 1.0,
+    "timestamp": 93.69
+  },
+  {
+    "speed_kmh": 7.303802490234375,
+    "rpm": 2627,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 1.0,
+    "timestamp": 93.8
+  },
+  {
+    "speed_kmh": 9.225659370422363,
+    "rpm": 2635,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 1.0,
+    "timestamp": 93.91
+  },
+  {
+    "speed_kmh": 10.95141315460205,
+    "rpm": 2780,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 1.0,
+    "timestamp": 94.02
+  },
+  {
+    "speed_kmh": 12.567469596862793,
+    "rpm": 3081,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 1.0,
+    "timestamp": 94.13
+  },
+  {
+    "speed_kmh": 14.033854484558105,
+    "rpm": 3280,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 1.0,
+    "timestamp": 94.24
+  },
+  {
+    "speed_kmh": 15.445116996765137,
+    "rpm": 3724,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.9988672733306885,
+    "timestamp": 94.35
+  },
+  {
+    "speed_kmh": 16.7597599029541,
+    "rpm": 4191,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.944060742855072,
+    "timestamp": 94.46
+  },
+  {
+    "speed_kmh": 18.0148868560791,
+    "rpm": 4653,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 94.57
+  },
+  {
+    "speed_kmh": 19.140409469604492,
+    "rpm": 5117,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 94.69
+  },
+  {
+    "speed_kmh": 20.130857467651367,
+    "rpm": 5519,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 94.8
+  },
+  {
+    "speed_kmh": 20.993925094604492,
+    "rpm": 5833,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 94.91
+  },
+  {
+    "speed_kmh": 21.52838897705078,
+    "rpm": 6077,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 95.02
+  },
+  {
+    "speed_kmh": 21.887977600097656,
+    "rpm": 6273,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.8999999761581421,
+    "timestamp": 95.13
+  },
+  {
+    "speed_kmh": 21.763532638549805,
+    "rpm": 6407,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.8810999393463135,
+    "timestamp": 95.24
+  },
+  {
+    "speed_kmh": 21.77680015563965,
+    "rpm": 6203,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.5408992767333984,
+    "timestamp": 95.35
+  },
+  {
+    "speed_kmh": 21.295394897460938,
+    "rpm": 6205,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.19124947488307953,
+    "timestamp": 95.46
+  },
+  {
+    "speed_kmh": 20.564592361450195,
+    "rpm": 6415,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 95.57
+  },
+  {
+    "speed_kmh": 19.250932693481445,
+    "rpm": 6211,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 95.68
+  },
+  {
+    "speed_kmh": 17.49623680114746,
+    "rpm": 4847,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 95.79
+  },
+  {
+    "speed_kmh": 15.900500297546387,
+    "rpm": 3586,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.13311567902565002,
+    "timestamp": 95.9
+  },
+  {
+    "speed_kmh": 14.3488187789917,
+    "rpm": 2563,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.28283578157424927,
+    "timestamp": 96.01
+  },
+  {
+    "speed_kmh": 12.542999267578125,
+    "rpm": 2307,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.4344138503074646,
+    "timestamp": 96.12
+  },
+  {
+    "speed_kmh": 10.950983047485352,
+    "rpm": 2282,
+    "gear": 2,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.5975134372711182,
+    "timestamp": 96.23
+  },
+  {
+    "speed_kmh": 9.612014770507812,
+    "rpm": 2623,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.7679610848426819,
+    "timestamp": 96.34
+  },
+  {
+    "speed_kmh": 7.956386089324951,
+    "rpm": 2825,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.9468664526939392,
+    "timestamp": 96.45
+  },
+  {
+    "speed_kmh": 6.4432525634765625,
+    "rpm": 3283,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 96.56
+  },
+  {
+    "speed_kmh": 5.0784077644348145,
+    "rpm": 3935,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 96.67
+  },
+  {
+    "speed_kmh": 3.695763349533081,
+    "rpm": 4369,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 96.78
+  },
+  {
+    "speed_kmh": 1.994858741760254,
+    "rpm": 5003,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 96.89
+  },
+  {
+    "speed_kmh": 1.9537476301193237,
+    "rpm": 5397,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 97.0
+  },
+  {
+    "speed_kmh": 2.997680425643921,
+    "rpm": 5699,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 97.11
+  },
+  {
+    "speed_kmh": 4.373085021972656,
+    "rpm": 6124,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 97.23
+  },
+  {
+    "speed_kmh": 5.848869800567627,
+    "rpm": 6321,
+    "gear": 2,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 97.34
+  },
+  {
+    "speed_kmh": 7.109119415283203,
+    "rpm": 6149,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 97.45
+  },
+  {
+    "speed_kmh": 8.213789939880371,
+    "rpm": 2778,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 97.56
+  },
+  {
+    "speed_kmh": 9.210603713989258,
+    "rpm": 2397,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 97.67
+  },
+  {
+    "speed_kmh": 8.420902252197266,
+    "rpm": 4749,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 97.78
+  },
+  {
+    "speed_kmh": 8.281599044799805,
+    "rpm": 6407,
+    "gear": 3,
+    "throttle": 0.6860000491142273,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 97.89
+  },
+  {
+    "speed_kmh": 8.192371368408203,
+    "rpm": 6415,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 98.0
+  },
+  {
+    "speed_kmh": 8.502256393432617,
+    "rpm": 6345,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 98.11
+  },
+  {
+    "speed_kmh": 9.186963081359863,
+    "rpm": 6285,
+    "gear": 3,
+    "throttle": 0.9519999027252197,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 98.22
+  },
+  {
+    "speed_kmh": 10.329795837402344,
+    "rpm": 5925,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 98.33
+  },
+  {
+    "speed_kmh": 11.387076377868652,
+    "rpm": 4769,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 98.44
+  },
+  {
+    "speed_kmh": 12.225811004638672,
+    "rpm": 3429,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 98.55
+  },
+  {
+    "speed_kmh": 12.938783645629883,
+    "rpm": 3357,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 98.67
+  },
+  {
+    "speed_kmh": 13.618730545043945,
+    "rpm": 3004,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 98.77
+  },
+  {
+    "speed_kmh": 14.26992416381836,
+    "rpm": 2769,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 98.88
+  },
+  {
+    "speed_kmh": 14.868484497070312,
+    "rpm": 2465,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 99.0
+  },
+  {
+    "speed_kmh": 15.343536376953125,
+    "rpm": 3291,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 99.11
+  },
+  {
+    "speed_kmh": 14.098544120788574,
+    "rpm": 5586,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 99.22
+  },
+  {
+    "speed_kmh": 13.448808670043945,
+    "rpm": 6404,
+    "gear": 3,
+    "throttle": 0.8660004138946533,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 99.33
+  },
+  {
+    "speed_kmh": 12.959917068481445,
+    "rpm": 6466,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 99.44
+  },
+  {
+    "speed_kmh": 12.987048149108887,
+    "rpm": 6495,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 99.55
+  },
+  {
+    "speed_kmh": 13.422377586364746,
+    "rpm": 5842,
+    "gear": 3,
+    "throttle": 0.8439996838569641,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 99.66
+  },
+  {
+    "speed_kmh": 14.342855453491211,
+    "rpm": 5235,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 99.77
+  },
+  {
+    "speed_kmh": 15.145679473876953,
+    "rpm": 3937,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 99.88
+  },
+  {
+    "speed_kmh": 15.76432991027832,
+    "rpm": 2995,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.9849827289581299,
+    "timestamp": 99.99
+  },
+  {
+    "speed_kmh": 16.34196662902832,
+    "rpm": 2642,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.9608146548271179,
+    "timestamp": 100.1
+  },
+  {
+    "speed_kmh": 16.916475296020508,
+    "rpm": 2321,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.9379259347915649,
+    "timestamp": 100.21
+  },
+  {
+    "speed_kmh": 16.48548698425293,
+    "rpm": 4456,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.9549927711486816,
+    "timestamp": 100.32
+  },
+  {
+    "speed_kmh": 15.673297882080078,
+    "rpm": 6434,
+    "gear": 3,
+    "throttle": 0.9620006084442139,
+    "brake": 0.0,
+    "steer_angle": -0.9889028072357178,
+    "timestamp": 100.43
+  },
+  {
+    "speed_kmh": 15.020892143249512,
+    "rpm": 6454,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 100.54
+  },
+  {
+    "speed_kmh": 14.815169334411621,
+    "rpm": 6361,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 100.65
+  },
+  {
+    "speed_kmh": 15.01716136932373,
+    "rpm": 6411,
+    "gear": 3,
+    "throttle": 0.9759999513626099,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 100.76
+  },
+  {
+    "speed_kmh": 15.70205307006836,
+    "rpm": 5606,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.9876611232757568,
+    "timestamp": 100.88
+  },
+  {
+    "speed_kmh": 16.605100631713867,
+    "rpm": 4608,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.9501941800117493,
+    "timestamp": 100.99
+  },
+  {
+    "speed_kmh": 17.313644409179688,
+    "rpm": 3149,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.9227297306060791,
+    "timestamp": 101.1
+  },
+  {
+    "speed_kmh": 17.930988311767578,
+    "rpm": 2922,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.9000627994537354,
+    "timestamp": 101.21
+  },
+  {
+    "speed_kmh": 18.527366638183594,
+    "rpm": 2623,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 101.32
+  },
+  {
+    "speed_kmh": 19.05750274658203,
+    "rpm": 2252,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 101.43
+  },
+  {
+    "speed_kmh": 17.7916202545166,
+    "rpm": 2234,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.905082106590271,
+    "timestamp": 101.54
+  },
+  {
+    "speed_kmh": 16.768831253051758,
+    "rpm": 2218,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.9437034130096436,
+    "timestamp": 101.65
+  },
+  {
+    "speed_kmh": 15.710853576660156,
+    "rpm": 2204,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.9872817397117615,
+    "timestamp": 101.76
+  },
+  {
+    "speed_kmh": 14.783926963806152,
+    "rpm": 2192,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 101.87
+  },
+  {
+    "speed_kmh": 13.899486541748047,
+    "rpm": 2181,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 101.98
+  },
+  {
+    "speed_kmh": 13.078558921813965,
+    "rpm": 2171,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 102.09
+  },
+  {
+    "speed_kmh": 12.3140869140625,
+    "rpm": 2163,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -1.0,
+    "timestamp": 102.2
+  },
+  {
+    "speed_kmh": 11.60123062133789,
+    "rpm": 2305,
+    "gear": 3,
+    "throttle": 0.19199998676776886,
+    "brake": 0.0,
+    "steer_angle": -0.9432998895645142,
+    "timestamp": 102.31
+  },
+  {
+    "speed_kmh": 11.05907917022705,
+    "rpm": 3733,
+    "gear": 3,
+    "throttle": 0.6360001564025879,
+    "brake": 0.0,
+    "steer_angle": -0.5936492085456848,
+    "timestamp": 102.42
+  },
+  {
+    "speed_kmh": 10.753268241882324,
+    "rpm": 6527,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.23454934358596802,
+    "timestamp": 102.54
+  },
+  {
+    "speed_kmh": 10.766595840454102,
+    "rpm": 6380,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 102.65
+  },
+  {
+    "speed_kmh": 11.144979476928711,
+    "rpm": 6479,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 102.76
+  },
+  {
+    "speed_kmh": 11.961531639099121,
+    "rpm": 6155,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 102.87
+  },
+  {
+    "speed_kmh": 13.230993270874023,
+    "rpm": 5993,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 102.98
+  },
+  {
+    "speed_kmh": 14.681285858154297,
+    "rpm": 5625,
+    "gear": 3,
+    "throttle": 0.7119994163513184,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 103.09
+  },
+  {
+    "speed_kmh": 15.830629348754883,
+    "rpm": 3791,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 103.2
+  },
+  {
+    "speed_kmh": 16.795888900756836,
+    "rpm": 3491,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 103.31
+  },
+  {
+    "speed_kmh": 17.7269344329834,
+    "rpm": 3266,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 103.42
+  },
+  {
+    "speed_kmh": 18.59327507019043,
+    "rpm": 3102,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 103.53
+  },
+  {
+    "speed_kmh": 19.39908790588379,
+    "rpm": 2917,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.12486914545297623,
+    "timestamp": 103.64
+  },
+  {
+    "speed_kmh": 20.177438735961914,
+    "rpm": 2693,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.26436856389045715,
+    "timestamp": 103.75
+  },
+  {
+    "speed_kmh": 20.95724868774414,
+    "rpm": 2363,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.4033554196357727,
+    "timestamp": 103.86
+  },
+  {
+    "speed_kmh": 20.68058204650879,
+    "rpm": 4205,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.5419749021530151,
+    "timestamp": 103.97
+  },
+  {
+    "speed_kmh": 19.65031623840332,
+    "rpm": 6378,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.6774860620498657,
+    "timestamp": 104.08
+  },
+  {
+    "speed_kmh": 18.982969284057617,
+    "rpm": 6355,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.8173331618309021,
+    "timestamp": 104.19
+  },
+  {
+    "speed_kmh": 18.687013626098633,
+    "rpm": 6247,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.8999999761581421,
+    "timestamp": 104.3
+  },
+  {
+    "speed_kmh": 18.96690559387207,
+    "rpm": 6063,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.58814936876297,
+    "timestamp": 104.41
+  },
+  {
+    "speed_kmh": 19.858760833740234,
+    "rpm": 6036,
+    "gear": 3,
+    "throttle": 0.9039998054504395,
+    "brake": 0.0,
+    "steer_angle": -0.2384994924068451,
+    "timestamp": 104.52
+  },
+  {
+    "speed_kmh": 21.18218421936035,
+    "rpm": 3663,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 104.63
+  },
+  {
+    "speed_kmh": 21.37133026123047,
+    "rpm": 2869,
+    "gear": 3,
+    "throttle": 0.7340001463890076,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 104.74
+  },
+  {
+    "speed_kmh": 20.486108779907227,
+    "rpm": 6213,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 104.85
+  },
+  {
+    "speed_kmh": 19.961528778076172,
+    "rpm": 6340,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 104.96
+  },
+  {
+    "speed_kmh": 20.101451873779297,
+    "rpm": 6311,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 105.07
+  },
+  {
+    "speed_kmh": 20.648479461669922,
+    "rpm": 6163,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 105.18
+  },
+  {
+    "speed_kmh": 21.64556884765625,
+    "rpm": 6421,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 105.29
+  },
+  {
+    "speed_kmh": 23.173940658569336,
+    "rpm": 6254,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 105.4
+  },
+  {
+    "speed_kmh": 25.117525100708008,
+    "rpm": 5853,
+    "gear": 3,
+    "throttle": 0.8079996109008789,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 105.51
+  },
+  {
+    "speed_kmh": 26.563386917114258,
+    "rpm": 4191,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 105.62
+  },
+  {
+    "speed_kmh": 28.134675979614258,
+    "rpm": 4008,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 105.73
+  },
+  {
+    "speed_kmh": 29.979528427124023,
+    "rpm": 3854,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 105.85
+  },
+  {
+    "speed_kmh": 31.052227020263672,
+    "rpm": 4442,
+    "gear": 3,
+    "throttle": 0.806000292301178,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 105.96
+  },
+  {
+    "speed_kmh": 32.508087158203125,
+    "rpm": 5147,
+    "gear": 3,
+    "throttle": 0.7460001707077026,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 106.07
+  },
+  {
+    "speed_kmh": 34.99094772338867,
+    "rpm": 4700,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 106.18
+  },
+  {
+    "speed_kmh": 37.12496566772461,
+    "rpm": 4449,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.07998043298721313,
+    "timestamp": 106.29
+  },
+  {
+    "speed_kmh": 39.760616302490234,
+    "rpm": 3796,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": -0.20742815732955933,
+    "timestamp": 106.4
+  },
+  {
+    "speed_kmh": 42.29716110229492,
+    "rpm": 3183,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 106.51
+  },
+  {
+    "speed_kmh": 44.91360855102539,
+    "rpm": 2369,
+    "gear": 3,
+    "throttle": 0.6499999761581421,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 106.62
+  },
+  {
+    "speed_kmh": 45.28020477294922,
+    "rpm": 5066,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 106.73
+  },
+  {
+    "speed_kmh": 45.44122314453125,
+    "rpm": 6332,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.03660498932003975,
+    "timestamp": 106.84
+  },
+  {
+    "speed_kmh": 45.93082046508789,
+    "rpm": 6335,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.16289497911930084,
+    "timestamp": 106.95
+  },
+  {
+    "speed_kmh": 46.754085540771484,
+    "rpm": 6279,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.28546035289764404,
+    "timestamp": 107.07
+  },
+  {
+    "speed_kmh": 47.99925231933594,
+    "rpm": 5706,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.19081775844097137,
+    "timestamp": 107.18
+  },
+  {
+    "speed_kmh": 49.815555572509766,
+    "rpm": 2820,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 107.29
+  },
+  {
+    "speed_kmh": 50.226200103759766,
+    "rpm": 2310,
+    "gear": 3,
+    "throttle": 0.09600000828504562,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 107.4
+  },
+  {
+    "speed_kmh": 50.193519592285156,
+    "rpm": 3363,
+    "gear": 3,
+    "throttle": 0.5399999618530273,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 107.51
+  },
+  {
+    "speed_kmh": 50.38631820678711,
+    "rpm": 5935,
+    "gear": 3,
+    "throttle": 0.9840008616447449,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 107.62
+  },
+  {
+    "speed_kmh": 50.892276763916016,
+    "rpm": 6331,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 107.73
+  },
+  {
+    "speed_kmh": 51.79545974731445,
+    "rpm": 6172,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 107.84
+  },
+  {
+    "speed_kmh": 53.13466262817383,
+    "rpm": 6122,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 107.95
+  },
+  {
+    "speed_kmh": 54.979515075683594,
+    "rpm": 6442,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 108.06
+  },
+  {
+    "speed_kmh": 57.29418182373047,
+    "rpm": 6217,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 108.17
+  },
+  {
+    "speed_kmh": 59.985069274902344,
+    "rpm": 3643,
+    "gear": 3,
+    "throttle": 0.819999635219574,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 108.28
+  },
+  {
+    "speed_kmh": 62.17727279663086,
+    "rpm": 3135,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 108.4
+  },
+  {
+    "speed_kmh": 64.58973693847656,
+    "rpm": 3228,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 108.51
+  },
+  {
+    "speed_kmh": 67.14600372314453,
+    "rpm": 3305,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 108.62
+  },
+  {
+    "speed_kmh": 69.60100555419922,
+    "rpm": 3457,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 108.73
+  },
+  {
+    "speed_kmh": 72.13954162597656,
+    "rpm": 3566,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 108.84
+  },
+  {
+    "speed_kmh": 74.62844848632812,
+    "rpm": 3697,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 108.95
+  },
+  {
+    "speed_kmh": 77.15497589111328,
+    "rpm": 3796,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 109.06
+  },
+  {
+    "speed_kmh": 79.60221099853516,
+    "rpm": 3958,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 109.17
+  },
+  {
+    "speed_kmh": 82.1229248046875,
+    "rpm": 4050,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 109.28
+  },
+  {
+    "speed_kmh": 84.58523559570312,
+    "rpm": 4186,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 109.39
+  },
+  {
+    "speed_kmh": 86.98826599121094,
+    "rpm": 4316,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 109.5
+  },
+  {
+    "speed_kmh": 89.39181518554688,
+    "rpm": 4496,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 109.61
+  },
+  {
+    "speed_kmh": 91.9465103149414,
+    "rpm": 4504,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 109.72
+  },
+  {
+    "speed_kmh": 94.28803253173828,
+    "rpm": 4670,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 109.83
+  },
+  {
+    "speed_kmh": 96.79415130615234,
+    "rpm": 4765,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 109.94
+  },
+  {
+    "speed_kmh": 99.208251953125,
+    "rpm": 4918,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 110.05
+  },
+  {
+    "speed_kmh": 101.60157775878906,
+    "rpm": 5030,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 110.16
+  },
+  {
+    "speed_kmh": 103.9963607788086,
+    "rpm": 5158,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 110.27
+  },
+  {
+    "speed_kmh": 106.45701599121094,
+    "rpm": 5225,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.03530940040946007,
+    "timestamp": 110.38
+  },
+  {
+    "speed_kmh": 108.81546783447266,
+    "rpm": 5333,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 110.49
+  },
+  {
+    "speed_kmh": 111.14835357666016,
+    "rpm": 5448,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 110.6
+  },
+  {
+    "speed_kmh": 113.47605895996094,
+    "rpm": 5536,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.0017992244102060795,
+    "timestamp": 110.72
+  },
+  {
+    "speed_kmh": 115.7154769897461,
+    "rpm": 5620,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.0675281286239624,
+    "timestamp": 110.82
+  },
+  {
+    "speed_kmh": 117.8423843383789,
+    "rpm": 5775,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": -0.13156770169734955,
+    "timestamp": 110.94
+  },
+  {
+    "speed_kmh": 119.66690063476562,
+    "rpm": 5959,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 111.05
+  },
+  {
+    "speed_kmh": 121.93408203125,
+    "rpm": 5919,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 111.16
+  },
+  {
+    "speed_kmh": 123.90438079833984,
+    "rpm": 6038,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 111.27
+  },
+  {
+    "speed_kmh": 125.90826416015625,
+    "rpm": 6073,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 111.38
+  },
+  {
+    "speed_kmh": 127.79560089111328,
+    "rpm": 6207,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 111.49
+  },
+  {
+    "speed_kmh": 129.7008514404297,
+    "rpm": 6304,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 111.6
+  },
+  {
+    "speed_kmh": 131.6373291015625,
+    "rpm": 6334,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 111.71
+  },
+  {
+    "speed_kmh": 132.78907775878906,
+    "rpm": 6217,
+    "gear": 1,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 111.82
+  },
+  {
+    "speed_kmh": 132.8259735107422,
+    "rpm": 4821,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 111.93
+  },
+  {
+    "speed_kmh": 132.1165313720703,
+    "rpm": 4807,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 112.04
+  },
+  {
+    "speed_kmh": 133.4248046875,
+    "rpm": 5012,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 112.15
+  },
+  {
+    "speed_kmh": 135.153076171875,
+    "rpm": 5088,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0421450175344944,
+    "timestamp": 112.27
+  },
+  {
+    "speed_kmh": 136.8189239501953,
+    "rpm": 5162,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 112.38
+  },
+  {
+    "speed_kmh": 138.56309509277344,
+    "rpm": 5194,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 112.49
+  },
+  {
+    "speed_kmh": 140.15655517578125,
+    "rpm": 5279,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 112.6
+  },
+  {
+    "speed_kmh": 141.8551788330078,
+    "rpm": 5317,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 112.71
+  },
+  {
+    "speed_kmh": 143.50735473632812,
+    "rpm": 5392,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 112.82
+  },
+  {
+    "speed_kmh": 145.16883850097656,
+    "rpm": 5433,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 112.93
+  },
+  {
+    "speed_kmh": 146.82522583007812,
+    "rpm": 5481,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.039019063115119934,
+    "timestamp": 113.04
+  },
+  {
+    "speed_kmh": 148.39341735839844,
+    "rpm": 5562,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 113.15
+  },
+  {
+    "speed_kmh": 149.9971923828125,
+    "rpm": 5603,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 113.26
+  },
+  {
+    "speed_kmh": 151.54971313476562,
+    "rpm": 5672,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 113.37
+  },
+  {
+    "speed_kmh": 153.10557556152344,
+    "rpm": 5721,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 113.48
+  },
+  {
+    "speed_kmh": 154.64111328125,
+    "rpm": 5769,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 113.6
+  },
+  {
+    "speed_kmh": 156.15476989746094,
+    "rpm": 5831,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 113.71
+  },
+  {
+    "speed_kmh": 157.6563262939453,
+    "rpm": 5872,
+    "gear": 4,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 113.82
+  },
+  {
+    "speed_kmh": 158.19500732421875,
+    "rpm": 5746,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 113.93
+  },
+  {
+    "speed_kmh": 157.38192749023438,
+    "rpm": 5721,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 114.04
+  },
+  {
+    "speed_kmh": 156.59716796875,
+    "rpm": 5689,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 114.15
+  },
+  {
+    "speed_kmh": 155.8188934326172,
+    "rpm": 5664,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 114.26
+  },
+  {
+    "speed_kmh": 151.07696533203125,
+    "rpm": 5322,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.9848920106887817,
+    "steer_angle": 0.0,
+    "timestamp": 114.37
+  },
+  {
+    "speed_kmh": 144.4452362060547,
+    "rpm": 5057,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.8433619737625122,
+    "steer_angle": 0.0,
+    "timestamp": 114.48
+  },
+  {
+    "speed_kmh": 138.22030639648438,
+    "rpm": 4886,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.8839396834373474,
+    "steer_angle": 0.0,
+    "timestamp": 114.59
+  },
+  {
+    "speed_kmh": 131.9147186279297,
+    "rpm": 4641,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.9422223567962646,
+    "steer_angle": 0.0,
+    "timestamp": 114.7
+  },
+  {
+    "speed_kmh": 126.69500732421875,
+    "rpm": 4617,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 114.81
+  },
+  {
+    "speed_kmh": 126.09785461425781,
+    "rpm": 4589,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 114.92
+  },
+  {
+    "speed_kmh": 125.90921020507812,
+    "rpm": 4633,
+    "gear": 4,
+    "throttle": 0.419999897480011,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 115.03
+  },
+  {
+    "speed_kmh": 126.78553009033203,
+    "rpm": 4728,
+    "gear": 4,
+    "throttle": 0.8640006184577942,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 115.15
+  },
+  {
+    "speed_kmh": 126.8567123413086,
+    "rpm": 4613,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 115.26
+  },
+  {
+    "speed_kmh": 125.37179565429688,
+    "rpm": 4492,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.7508621215820312,
+    "steer_angle": 0.0,
+    "timestamp": 115.37
+  },
+  {
+    "speed_kmh": 119.50605010986328,
+    "rpm": 4202,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.8924282193183899,
+    "steer_angle": 0.0,
+    "timestamp": 115.48
+  },
+  {
+    "speed_kmh": 113.7380599975586,
+    "rpm": 4018,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.7883846163749695,
+    "steer_angle": 0.0,
+    "timestamp": 115.59
+  },
+  {
+    "speed_kmh": 107.51791381835938,
+    "rpm": 3817,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 0.7697141170501709,
+    "steer_angle": 0.0,
+    "timestamp": 115.7
+  },
+  {
+    "speed_kmh": 101.67475891113281,
+    "rpm": 3538,
+    "gear": 4,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "steer_angle": 0.0,
+    "timestamp": 115.81
+  },
+  {
+    "speed_kmh": 95.59770965576172,
+    "rpm": 4593,
+    "gear": 1,
+    "throttle": 0.2454545497894287,
+    "brake": 0.7401991486549377,
+    "steer_angle": 0.0,
+    "timestamp": 115.92
+  },
+  {
+    "speed_kmh": 92.62200164794922,
+    "rpm": 4358,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 116.03
+  },
+  {
+    "speed_kmh": 92.2972640991211,
+    "rpm": 4308,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 116.14
+  },
+  {
+    "speed_kmh": 91.7963638305664,
+    "rpm": 4279,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 116.25
+  },
+  {
+    "speed_kmh": 91.29708099365234,
+    "rpm": 4260,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 116.36
+  },
+  {
+    "speed_kmh": 90.78779602050781,
+    "rpm": 4231,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 116.47
+  },
+  {
+    "speed_kmh": 90.2977523803711,
+    "rpm": 4210,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 116.58
+  },
+  {
+    "speed_kmh": 89.82479858398438,
+    "rpm": 4187,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 116.69
+  },
+  {
+    "speed_kmh": 89.33250427246094,
+    "rpm": 4174,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 116.8
+  },
+  {
+    "speed_kmh": 88.8725357055664,
+    "rpm": 4146,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 116.92
+  },
+  {
+    "speed_kmh": 88.3991470336914,
+    "rpm": 4122,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 117.03
+  },
+  {
+    "speed_kmh": 87.94480895996094,
+    "rpm": 4102,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 117.14
+  },
+  {
+    "speed_kmh": 87.50041198730469,
+    "rpm": 4081,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 117.25
+  },
+  {
+    "speed_kmh": 87.07205963134766,
+    "rpm": 4058,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.07583951205015182,
+    "timestamp": 117.36
+  },
+  {
+    "speed_kmh": 86.64321899414062,
+    "rpm": 4041,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 117.47
+  },
+  {
+    "speed_kmh": 86.24242401123047,
+    "rpm": 4022,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 117.58
+  },
+  {
+    "speed_kmh": 81.34265899658203,
+    "rpm": 3651,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.9102059602737427,
+    "steer_angle": 0.0,
+    "timestamp": 117.69
+  },
+  {
+    "speed_kmh": 75.66397857666016,
+    "rpm": 3445,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.8001288771629333,
+    "steer_angle": 0.0,
+    "timestamp": 117.8
+  },
+  {
+    "speed_kmh": 70.30496215820312,
+    "rpm": 3196,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.8323776721954346,
+    "steer_angle": 0.0,
+    "timestamp": 117.91
+  },
+  {
+    "speed_kmh": 64.91436767578125,
+    "rpm": 2957,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.7883599400520325,
+    "steer_angle": 0.0,
+    "timestamp": 118.03
+  },
+  {
+    "speed_kmh": 59.542396545410156,
+    "rpm": 2707,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.8394048810005188,
+    "steer_angle": 0.0,
+    "timestamp": 118.14
+  },
+  {
+    "speed_kmh": 54.44123840332031,
+    "rpm": 2479,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.8032053112983704,
+    "steer_angle": 0.0,
+    "timestamp": 118.25
+  },
+  {
+    "speed_kmh": 49.08990478515625,
+    "rpm": 2292,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.8311483263969421,
+    "steer_angle": 0.0,
+    "timestamp": 118.36
+  },
+  {
+    "speed_kmh": 45.576805114746094,
+    "rpm": 2269,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 118.47
+  },
+  {
+    "speed_kmh": 45.51367950439453,
+    "rpm": 2249,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 118.58
+  },
+  {
+    "speed_kmh": 45.39948272705078,
+    "rpm": 2231,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.0964847281575203,
+    "timestamp": 118.69
+  },
+  {
+    "speed_kmh": 45.26996994018555,
+    "rpm": 2216,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.14297395944595337,
+    "timestamp": 118.8
+  },
+  {
+    "speed_kmh": 45.17610549926758,
+    "rpm": 2846,
+    "gear": 3,
+    "throttle": 0.4079999029636383,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 118.92
+  },
+  {
+    "speed_kmh": 45.24898910522461,
+    "rpm": 4972,
+    "gear": 3,
+    "throttle": 0.840000569820404,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 119.02
+  },
+  {
+    "speed_kmh": 45.60176467895508,
+    "rpm": 6390,
+    "gear": 3,
+    "throttle": 1.0,
+    "brake": 0.0,
+    "steer_angle": 0.0,
+    "timestamp": 119.13
+  },
+  {
+    "speed_kmh": 46.3178825378418,
+    "rpm": 5281,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.09953552484512329,
+    "timestamp": 119.25
+  },
+  {
+    "speed_kmh": 47.43152618408203,
+    "rpm": 3282,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.22177626192569733,
+    "timestamp": 119.36
+  },
+  {
+    "speed_kmh": 48.03403091430664,
+    "rpm": 2266,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.3433617949485779,
+    "timestamp": 119.47
+  },
+  {
+    "speed_kmh": 47.863346099853516,
+    "rpm": 2246,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.46493804454803467,
+    "timestamp": 119.58
+  },
+  {
+    "speed_kmh": 47.636722564697266,
+    "rpm": 2229,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.5866347551345825,
+    "timestamp": 119.69
+  },
+  {
+    "speed_kmh": 47.35963821411133,
+    "rpm": 2214,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.5937804579734802,
+    "timestamp": 119.8
+  },
+  {
+    "speed_kmh": 47.35712814331055,
+    "rpm": 2200,
+    "gear": 3,
+    "throttle": 0.0,
+    "brake": 0.0,
+    "steer_angle": -0.24413059651851654,
+    "timestamp": 119.91
+  }
+]
